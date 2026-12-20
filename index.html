@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ShodhRadar – JRF, SRF, Project, Postdoc & PhD Vacancies in India and Abroad (Updated Daily)</title>
+<meta name="description" content="Latest research vacancies in India, updated every day: JRF, SRF, project associate, research associate, postdoc and PhD admissions at IITs, IISc, IISERs, CSIR, ICAR, ICMR, DBT institutes and universities, with official links.">
+<meta name="keywords" content="JRF vacancy, SRF vacancy, project associate jobs, PhD admission 2027, research jobs India, CSIR jobs, IIT project positions, postdoc India, research associate vacancy">
+<meta property="og:title" content="ShodhRadar – Every research vacancy in India, one place">
+<meta property="og:description" content="JRF, SRF, project, postdoc and PhD admission notices from official institute websites, updated daily.">
+<meta property="og:type" content="website">
+<link rel="alternate" type="application/rss+xml" title="ShodhRadar vacancies" href="feed.xml">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 34'%3E%3Ccircle cx='17' cy='17' r='16' fill='%230f766e'/%3E%3Cpath d='M17 17 L28 9' stroke='%23fff' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='24' cy='21.5' r='3' fill='%23f59e0b'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/config.js"></script>
+</head>
+<body data-page="home">
+
+<section class="hero"><div class="wrap">
+  <h1>Every <span>research vacancy</span> in India,<br>one place.</h1>
+  <p class="lead">JRF, SRF, project associate, research associate, postdoc and PhD admission notices, collected every morning from official websites of IITs, IISc, IISERs, CSIR, ICAR, ICMR, DBT institutes and universities, plus international postdoc and PhD positions and major fellowships. Each one links straight to the official notice.</p>
+  <div class="stats">
+    <div class="stat"><b id="s-total">—</b><span>Live listings</span></div>
+    <div class="stat"><b id="s-new">—</b><span>New today</span></div>
+    <div class="stat"><b id="s-inst">—</b><span>Institutes</span></div>
+    <div class="stat"><b id="s-upd">—</b><span>Last updated</span></div>
+  </div>
+  <form class="searchbar" id="searchform" role="search">
+    <input id="q" type="search" placeholder="Search: e.g. JRF botany, CSIR NET, Guwahati, bioinformatics, IIT…" aria-label="Search vacancies">
+    <button type="submit">Search</button>
+  </form>
+  <div class="quick">
+    <span class="chip" data-cat="PhD Admission">🎓 PhD admissions</span>
+    <span class="chip" data-cat="JRF / SRF">🔬 JRF / SRF</span>
+    <span class="chip" data-cat="Project Staff">🧪 Project staff</span>
+    <span class="chip" data-cat="Research Associate">📘 Research associate</span>
+    <span class="chip" data-cat="Postdoc">🌍 Postdoc</span>
+  </div>
+</div></section>
+
+<div class="wrap"><div class="ad" data-slot="top">Advertisement</div></div>
+
+<main class="wrap layout">
+  <aside class="filters panel">
+    <h3>Filter</h3>
+    <label class="f" for="f-cat">Position type</label><select id="f-cat"></select>
+    <label class="f" for="f-sub">Subject</label><select id="f-sub"></select>
+    <label class="f" for="f-org">Institute type</label><select id="f-org"></select>
+    <label class="f" for="f-state" id="loc-label">State</label><select id="f-state"></select>
+    <label class="check"><input type="checkbox" id="f-open" checked> Hide expired</label>
+    <label class="check"><input type="checkbox" id="f-upd"> Hide results / updates</label>
+    <label class="check"><input type="checkbox" id="f-new"> New today only</label>
+    <button class="reset" id="reset" type="button">Clear filters</button>
+  </aside>
+
+  <section>
+    <div class="tabs" role="tablist">
+      <button class="tab on" data-region="India" role="tab">🇮🇳 India <span id="n-India"></span></button>
+      <button class="tab" data-region="International" role="tab">🌍 International <span id="n-International"></span></button>
+      <button class="tab" data-region="Fellowships" role="tab">🏆 Fellowships <span id="n-Fellowships"></span></button>
+    </div>
+    <div class="listhead">
+      <h2 id="count">Loading vacancies…</h2>
+      <label class="sort">Sort <select id="sort"><option value="new">Newest first</option><option value="deadline">Closing soon</option></select></label>
+    </div>
+    <div id="list"></div>
+    <button class="btn more" id="more" hidden>Show more vacancies</button>
+  </section>
+
+  <aside class="rail">
+    <div class="panel">
+      <h4>📢 Never miss a vacancy</h4>
+      <p>New JRF, project and PhD notices posted to our channel every morning.</p>
+      <a class="btn tg" data-link="telegramUrl" target="_blank" rel="noopener">Join Telegram channel</a>
+      <a class="btn wa" data-link="whatsappUrl" target="_blank" rel="noopener">Join WhatsApp channel</a>
+    </div>
+    <div class="panel premium">
+      <h4>⭐ Premium subject alerts</h4>
+      <p>Only the vacancies for <b>your</b> subject and state, emailed daily, plus closing-soon reminders.</p>
+      <div class="price" data-text="premiumPrice">₹49 / month</div>
+      <a class="btn" href="alerts.html">See plans</a>
+    </div>
+    <div class="ad tall" data-slot="sidebar">Advertisement</div>
+    <div class="panel">
+      <h4>🏛 Institutes & coaching centres</h4>
+      <p>Feature your vacancy, PhD admission or NET/GATE course at the top of the list.</p>
+      <a class="btn" href="advertise.html">Advertise with us</a>
+    </div>
+  </aside>
+</main>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
