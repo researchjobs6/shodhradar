@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-21T01:26+05:30",
+ "updated": "2026-12-21T07:31+05:30",
  "count": 387,
- "new_today": 387,
+ "new_today": 0,
  "jobs": [
   {
    "id": "8a9bc76804d7eb13",
@@ -20,7 +20,8 @@
    "link": "https://iitr.ac.in/Careers/static/Project_Jobs/HY/2026/adv16122026.pdf",
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "067f310a4bc59d92",
@@ -39,7 +40,8 @@
    "link": "https://gbu.edu.in/wp-content/uploads/2026/12/JRF-advertisement-17122026.pdf",
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "3fa61d3b99e694d2",
@@ -58,7 +60,8 @@
    "link": "https://docs.google.com/forms/d/1E2ARZT4NeEjbWGJimnNPKoS9bXkl67K-5SCjjzKU2sQ/viewform?pli=1&ts=6b237387&pli=1&edit_requested=true",
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "9277220407748137",
@@ -77,7 +80,8 @@
    "link": "https://www.iiserkol.ac.in/web/assets/advertisements/1797218976_adv_sourin_srf-ra_dec_2026.pdf",
    "source_page": "https://www.iiserkol.ac.in/web/advertisements",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "c231677766a7e8e8",
@@ -96,7 +100,8 @@
    "link": "https://gbu.edu.in/wp-content/uploads/2026/12/GSBTM-advertisement-GAP-16122026.pdf",
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "49d0b1b1e167d7d3",
@@ -115,7 +120,8 @@
    "link": "https://docs.google.com/forms/d/e/1FAIpQLSeXREq7cxET4ng9OdQHmhR7_BFcsw_Y03zgbyxzerrViLYr9Q/viewform",
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "cf8ae7998b3b1c05",
@@ -134,7 +140,8 @@
    "link": "https://www.iitk.ac.in/dord/project/scdt-pa-16-12-26.html",
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "cdbfeb12b5e85bd1",
@@ -153,7 +160,8 @@
    "link": "https://www.iitk.ac.in/dord/project/scdt-pe-ps-16-12-26.html",
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "8e806137f0b0d27e",
@@ -172,7 +180,8 @@
    "link": "https://iitr.ac.in/Careers/static/Project_Jobs/CE/2026/adv191220264.pdf",
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "511b1599fcf22e80",
@@ -191,7 +200,8 @@
    "link": "https://iitr.ac.in/Careers/static/Project_Jobs/PPE/2026/adv19122026.pdf",
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "e07a1badba167a3b",
@@ -210,7 +220,8 @@
    "link": "https://www.iitk.ac.in/dord/project/bsbe-prs-I-08-12-26.html",
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "e6b379673b56092c",
@@ -229,7 +240,8 @@
    "link": "https://iitbhu.ac.in/contents/institute/2026/project/project_srf_ece_twin.pdf",
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "ce9f8a79783a3e50",
@@ -248,7 +260,8 @@
    "link": "https://www.nii.res.in/sites/default/files/announcement/events/Otsuka%20SRF%20%28December%202026%29_0.pdf",
    "source_page": "https://www.nii.res.in/en/announcements",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "919dc7443ae4f544",
@@ -267,7 +280,8 @@
    "link": "https://gbu.edu.in/wp-content/uploads/2026/12/Adversisement-for-Posdoc_Plant-Biotechnology-07122026.pdf",
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "872e13d9a8977b14",
@@ -286,7 +300,8 @@
    "link": "https://docs.google.com/forms/d/e/1FAIpQLSdMkL6Bt3gcB24LSXvRveqsrsKJ2zoXPbICZ23ZVmgwo6e6_g/viewform",
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "4033b15472a1fe94",
@@ -305,7 +320,8 @@
    "link": "https://www.iitk.ac.in/dord/project/che-jrf-18-12-26.html",
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "8271a9e268515ec6",
@@ -324,7 +340,8 @@
    "link": "https://www.iitk.ac.in/dord/project/me-pe-r-04-12-26.html",
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "14772c0c25c8662c",
@@ -343,7 +360,8 @@
    "link": "https://www.iitk.ac.in/dord/project/me-pe-v-04-12-26.html",
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "c133b83f18c56169",
@@ -362,7 +380,8 @@
    "link": "https://iitr.ac.in/Careers/static/Project_Jobs/ECE/2026/adv191220261.pdf",
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "72659372e917f0f9",
@@ -381,7 +400,8 @@
    "link": "https://iitbhu.ac.in/contents/institute/2026/project/project_sa_cse_across.pdf",
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "4fb719f09214a206",
@@ -400,7 +420,8 @@
    "link": "https://www.iitk.ac.in/dord/project/bsbe-pa-ib-14-12-26.html",
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "70e85b9f83e1b1f4",
@@ -419,7 +440,8 @@
    "link": "https://iitr.ac.in/Careers/static/Project_Jobs/PPE/2026/adv191220262.pdf",
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "2efdd6ae0cf618eb",
@@ -438,7 +460,8 @@
    "link": "https://www.iitk.ac.in/dord/project/scdt-jrf-16-12-26.html",
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "db6d497852969ac3",
@@ -457,7 +480,8 @@
    "link": "https://iitr.ac.in/Careers/static/Project_Jobs/AR/2026/adv161220261.pdf",
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "6438a1c98854ac59",
@@ -476,7 +500,8 @@
    "link": "https://iitr.ac.in/Careers/static/Project_Jobs/ES/2026/adv191220263.pdf",
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "d70de8f61f91fe28",
@@ -495,7 +520,8 @@
    "link": "https://iitr.ac.in/Careers/static/Project_Jobs/PH/2026/adv27112026.pdf",
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "14971a6c18cd5130",
@@ -514,7 +540,8 @@
    "link": "https://www.iitk.ac.in/dord/project/scdt-ps-pe-16-12-26.html",
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "6e3ddf41715d6c26",
@@ -533,7 +560,8 @@
    "link": "https://iitr.ac.in/Careers/static/Project_Jobs/CE/2026/adv161220262.pdf",
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "8429d318263c015e",
@@ -552,7 +580,8 @@
    "link": "https://iitr.ac.in/Careers/static/Project_Jobs/BSBE/2026/adv15122026.pdf",
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "5ab3430ac6897d1d",
@@ -571,7 +600,8 @@
    "link": "https://iitr.ac.in/Careers/static/Project_Jobs/MI/2026/adv081220262.pdf",
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "0594ced04fa05d3e",
@@ -590,7 +620,8 @@
    "link": "https://www.nii.res.in/sites/default/files/announcement/events/RA_I_II_III%20%28Wellcome%29%20Dec%2026.pdf",
    "source_page": "https://www.nii.res.in/en/announcements",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "f5dd1cd2fef47910",
@@ -609,7 +640,8 @@
    "link": "https://iitr.ac.in/Careers/static/Project_Jobs/HSS/2026/adv111220261.pdf",
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "84ff6a0b3ed47b0f",
@@ -628,7 +660,8 @@
    "link": "https://www.iiserkol.ac.in/web/assets/advertisements/1797608466_adv_pbhadury_se_pa_dec_18_2026.pdf",
    "source_page": "https://www.iiserkol.ac.in/web/advertisements",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "867338906502cc4b",
@@ -647,7 +680,8 @@
    "link": "https://www.iisc.ac.in/wp-content/uploads/2026/11/RA-I_Ad_WRLDC.pdf",
    "source_page": "https://www.iisc.ac.in/careers/contract-project-staff/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "790b2e1e08aaa4b7",
@@ -666,7 +700,8 @@
    "link": "https://iitbhu.ac.in/contents/institute/2026/project/project_jrf_phe_pulp.pdf",
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "c691502a7724d543",
@@ -685,7 +720,8 @@
    "link": "https://iitbhu.ac.in/contents/institute/2026/project/project_pta_phe_pulp.pdf",
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "27c7163d163ce951",
@@ -704,7 +740,8 @@
    "link": "https://iitr.ac.in/Careers/static/Project_Jobs/HSS/2026/adv11122026.pdf",
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "438db1891a541acd",
@@ -723,7 +760,8 @@
    "link": "https://iitr.ac.in/Careers/static/Project_Jobs/HRE/2026/adv011220261.pdf",
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "1245367c876d1a48",
@@ -742,7 +780,8 @@
    "link": "https://iitr.ac.in/Careers/static/Project_Jobs/HRE/2026/adv01122026.pdf",
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "3bdefd20c5eff611",
@@ -761,7 +800,8 @@
    "link": "https://www.iisc.ac.in/wp-content/uploads/2026/11/ICED-DRIP-Civil-IISc.pdf",
    "source_page": "https://www.iisc.ac.in/careers/contract-project-staff/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "2944823c64090f01",
@@ -780,7 +820,8 @@
    "link": "https://www.iisc.ac.in/wp-content/uploads/2026/10/AMRIT-Job-posting-sEEG-project-associate.pdf",
    "source_page": "https://www.iisc.ac.in/careers/contract-project-staff/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "7fbb42d715dde4b5",
@@ -799,7 +840,8 @@
    "link": "https://www.iisc.ac.in/wp-content/uploads/2026/09/20260924-Staff-Hiring-Advertisement-NQM-Civil-IISc.pdf",
    "source_page": "https://www.iisc.ac.in/careers/contract-project-staff/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "bce2ae8903b72fe9",
@@ -818,7 +860,8 @@
    "link": "https://www.iisc.ac.in/wp-content/uploads/2026/09/ADVERTISEMENT-FOR-THE-POST-SRF.pdf",
    "source_page": "https://www.iisc.ac.in/careers/contract-project-staff/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "87a648b68037f9d1",
@@ -837,7 +880,8 @@
    "link": "https://www.iisc.ac.in/wp-content/uploads/2026/09/advertisement_PAssociate.pdf",
    "source_page": "https://www.iisc.ac.in/careers/contract-project-staff/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "7b503435578fae1b",
@@ -856,7 +900,8 @@
    "link": "https://www.iisc.ac.in/wp-content/uploads/2026/08/Project-Assistant-Hiring-The-RamLab-ICER-IISc.pdf",
    "source_page": "https://www.iisc.ac.in/careers/contract-project-staff/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "80158af4e9f8fc83",
@@ -875,7 +920,8 @@
    "link": "https://www.iisc.ac.in/wp-content/uploads/2026/08/RA-post-advertisement.pdf",
    "source_page": "https://www.iisc.ac.in/careers/contract-project-staff/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "1e133fbb6568b7d5",
@@ -894,7 +940,8 @@
    "link": "https://www.iisc.ac.in/wp-content/uploads/2026/08/Research-Associate-Postdoc-The-RamLab-ICER-IISc.pdf",
    "source_page": "https://www.iisc.ac.in/careers/contract-project-staff/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "87a28840761281d3",
@@ -913,7 +960,8 @@
    "link": "https://www.iisc.ac.in/wp-content/uploads/2026/08/wireless-networks.pdf",
    "source_page": "https://www.iisc.ac.in/careers/contract-project-staff/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "f80b1a5e33026c51",
@@ -932,7 +980,8 @@
    "link": "https://www.iitk.ac.in/dord/project/bsbe-ra-I-08-12-26.html",
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "9e72624485e8f56a",
@@ -951,7 +1000,8 @@
    "link": "https://www.iitk.ac.in/dord/project/spase-pa-II-08-12-26.html",
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "bc4e03ce0da3568d",
@@ -970,7 +1020,8 @@
    "link": "https://www.iitk.ac.in/dord/project/che-pe-07-12-26.html",
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "6055a7fc08fdb06d",
@@ -989,7 +1040,8 @@
    "link": "https://www.iitk.ac.in/dord/project/che-spa-07-12-26.html",
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "a652c68012e89b63",
@@ -1008,7 +1060,8 @@
    "link": "https://www.iitk.ac.in/dord/project/che-peo-07-12-26.html",
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "c5e83b0052284689",
@@ -1027,7 +1080,8 @@
    "link": "https://www.iitk.ac.in/dord/project/dir-speo-27-11-26.html",
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "f190851e0d554607",
@@ -1046,7 +1100,8 @@
    "link": "https://www.iitk.ac.in/dord/project/cs-pa-I-25-11-26.html",
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "78d050c34b644f51",
@@ -1065,7 +1120,8 @@
    "link": "https://www.iitk.ac.in/dord/project/che-pe-16-11-26.html",
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "2327be7c6d633f53",
@@ -1084,7 +1140,8 @@
    "link": "https://www.iitk.ac.in/dord/project/bsbe-ra-III-09-11-26.html",
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "49b9cd8623765ea5",
@@ -1103,7 +1160,8 @@
    "link": "https://www.iitk.ac.in/dord/project/che-ra-I-09-11-26.html",
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "9ba5e8018f74c4d3",
@@ -1122,7 +1180,8 @@
    "link": "https://www.iitk.ac.in/dord/project/bsbe-jrf-26-10-26.html",
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "08481743fac86971",
@@ -1141,7 +1200,8 @@
    "link": "https://www.iitk.ac.in/dord/project/dord-peo-05-11-26.html",
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "6e1e4532c076d02c",
@@ -1160,7 +1220,8 @@
    "link": "https://www.iitk.ac.in/dord/project/see-sps-03-11-26.html",
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "1bff14c295396f35",
@@ -1179,7 +1240,8 @@
    "link": "https://www.iitk.ac.in/dord/project/naf-pa-29-10-26.html",
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "89db3a088c0d3889",
@@ -1198,7 +1260,8 @@
    "link": "https://www.iitk.ac.in/dord/project/ee-jrf-28-10-26.html",
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "fc9f143dbb4bcce9",
@@ -1217,7 +1280,8 @@
    "link": "https://www.iitk.ac.in/dord/project/doaa-pe-22-10-26.html",
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "32ea8b1ba7864a69",
@@ -1236,7 +1300,8 @@
    "link": "https://www.iitk.ac.in/dord/project/see-ra-I-27-10-26.html",
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "65ce87f1af79f50f",
@@ -1255,7 +1320,8 @@
    "link": "https://www.iitk.ac.in/dord/project/bsbe-ra-III-26-10-26.html",
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "024433e0ed25d449",
@@ -1274,7 +1340,8 @@
    "link": "https://www.iitk.ac.in/dord/project/ee-pa-I-23-10-26.html",
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "b383a3c50bd32770",
@@ -1293,7 +1360,8 @@
    "link": "https://www.iitk.ac.in/dord/project/ee-ps-II-23-10-26.html",
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "e8d3c98fe0dff96a",
@@ -1312,7 +1380,8 @@
    "link": "https://www.iitk.ac.in/dord/project/doaa-ppdf-23-10-26.html",
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "20517a8496326c87",
@@ -1331,7 +1400,8 @@
    "link": "https://www.iitk.ac.in/dord/project/mse-pa-I-14-10-26.html",
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "c644776fb702c6b3",
@@ -1350,7 +1420,8 @@
    "link": "https://www.iitk.ac.in/dord/project/me-spa-13-10-26.html",
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "b38b3f004cd60e97",
@@ -1369,7 +1440,8 @@
    "link": "https://www.iitk.ac.in/dord/project/me-pe-13-10-26.html",
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "2d6fcb5c64475515",
@@ -1388,7 +1460,8 @@
    "link": "https://www.iitk.ac.in/dord/project/che-ppdf-07-10-26.html",
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "948af35c827fea35",
@@ -1407,7 +1480,8 @@
    "link": "https://www.iitk.ac.in/dord/project/chm-pa-I-198-24-09-26.html",
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "e57fa886594c4f76",
@@ -1426,7 +1500,8 @@
    "link": "https://www.iitk.ac.in/dord/project/chm-pa-I-24-09-26.html",
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "5503483fec179484",
@@ -1445,7 +1520,8 @@
    "link": "https://www.iitk.ac.in/dord/project/chm-ra-II-24-09-26.html",
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "e16e1807f91040db",
@@ -1464,7 +1540,8 @@
    "link": "https://www.iitk.ac.in/dord/project/mse-ppdf-24-09-26.html",
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "62d66461da997932",
@@ -1483,7 +1560,8 @@
    "link": "https://www.iitk.ac.in/dord/project/cse-peo-23-08-26.html",
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "436728e5f8dedff5",
@@ -1502,7 +1580,8 @@
    "link": "https://www.iitk.ac.in/dord/project/naf-jrf-22-09-26.html",
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "482650b4a89a3e4f",
@@ -1521,7 +1600,8 @@
    "link": "https://www.iitk.ac.in/dord/project/bsbe-pa-16-09-26.html",
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "3a2021ea5b6e0bb4",
@@ -1540,7 +1620,8 @@
    "link": "https://www.iitk.ac.in/dord/project/che-pe-15-09-26.html",
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "c8a0b7e46e7c7210",
@@ -1559,7 +1640,8 @@
    "link": "https://www.iitk.ac.in/dord/project/naf-pe-15-09-26.html",
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "ff8871f4b156fb13",
@@ -1578,7 +1660,8 @@
    "link": "https://www.iitk.ac.in/dord/project/naf-pa-15-09-26.html",
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "5b8d3c75cc0a10de",
@@ -1597,7 +1680,8 @@
    "link": "https://www.iitk.ac.in/dord/project/ipr-peo-14-09-26.html",
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "abdeaec742a967c8",
@@ -1616,7 +1700,8 @@
    "link": "https://www.iitk.ac.in/dord/project/ncg-peo-11-09-26.html",
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "4b075b5f3215a4cd",
@@ -1635,7 +1720,8 @@
    "link": "https://www.iitk.ac.in/dord/project/ncg-sps-spe-11-09-26.html",
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "1aa1ed60ffdf621d",
@@ -1654,7 +1740,8 @@
    "link": "https://www.iitk.ac.in/dord/project/ncg-ps-pe-11-09-26.html",
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "c8445b7ed88beae4",
@@ -1673,7 +1760,8 @@
    "link": "https://www.iitk.ac.in/dord/project/mse-ppdf-09-09-26.html",
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "d5658dbf7bd1d13e",
@@ -1692,7 +1780,8 @@
    "link": "https://www.iitk.ac.in/dord/project/see-peo-08-09-26.html",
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "c14edfb5588658f1",
@@ -1711,7 +1800,8 @@
    "link": "https://www.iitk.ac.in/dord/project/see-spe-08-09-26.html",
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "687de1f80c30da53",
@@ -1730,7 +1820,8 @@
    "link": "https://www.iitk.ac.in/dord/project/see-ppdf-08-09-26.html",
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "5e349ad1633f1ff7",
@@ -1749,7 +1840,8 @@
    "link": "https://www.iitk.ac.in/dord/project/es-spa-08-09-26.html",
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "3eb9f81be948b1fd",
@@ -1768,7 +1860,8 @@
    "link": "https://www.iitk.ac.in/dord/project/es-pa-08-09-26.html",
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "e905877de9c57d3a",
@@ -1787,7 +1880,8 @@
    "link": "https://www.iitk.ac.in/dord/project/me-ra-I-01-09-26.html",
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "20f82f1264be2da3",
@@ -1806,7 +1900,8 @@
    "link": "https://www.iitk.ac.in/dord/project/scdt-ps-31-06-26.html",
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "7b7b3d17d865c52d",
@@ -1825,7 +1920,8 @@
    "link": "https://www.iitk.ac.in/dord/project/ee-ppdf-28-08-2026.html",
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "fd331301b3e95369",
@@ -1844,7 +1940,8 @@
    "link": "https://www.iitk.ac.in/dord/project/mse-ppdf-28-08-26.html",
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "2cb511b23c7011c0",
@@ -1863,7 +1960,8 @@
    "link": "https://www.iitk.ac.in/dord/project/ce-pa-I-27-08-26.html",
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "4ead855ef5bb7363",
@@ -1882,7 +1980,8 @@
    "link": "https://www.iitk.ac.in/dord/project/cse-speo-21-08-26.html",
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "1fa01623fe443d6d",
@@ -1901,7 +2000,8 @@
    "link": "https://iitbhu.ac.in/contents/institute/2026/project/project_jrf_ra_ece_sensing.pdf",
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "ff3df4cbe8690d72",
@@ -1920,7 +2020,8 @@
    "link": "https://iitbhu.ac.in/contents/institute/2026/project/project_bce_jrf_biology.pdf",
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "a1aa2580ac118df7",
@@ -1939,7 +2040,8 @@
    "link": "https://iitbhu.ac.in/contents/institute/2026/project/project_ps1_phe_icmr_pvdf.pdf",
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "f61bfc1fdb873eb6",
@@ -1958,7 +2060,8 @@
    "link": "https://iitbhu.ac.in/contents/institute/2026/project/project_jrf_civ_geodetic.pdf",
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "8f90b66d4154c974",
@@ -1977,7 +2080,8 @@
    "link": "https://iitbhu.ac.in/contents/institute/2026/project/project_min_jrf_drum.pdf",
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "3f7908e7e4fc86f1",
@@ -1996,7 +2100,8 @@
    "link": "https://iitbhu.ac.in/contents/institute/2026/project/project_jra_phe_machine.pdf",
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "773d3a24c0ab66e4",
@@ -2015,7 +2120,8 @@
    "link": "https://iitbhu.ac.in/contents/institute/2026/project/project_pts_phe_microhomology.pdf",
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "853b4d29e52c2902",
@@ -2034,7 +2140,8 @@
    "link": "https://iitbhu.ac.in/contents/institute/2026/project/project_pts_phe_microhomology_form.pdf",
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "a4cc0592368c6765",
@@ -2053,7 +2160,8 @@
    "link": "https://iitbhu.ac.in/contents/institute/2026/project/project_ece_jrf_wearable.pdf",
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "2ad2a762ddfa5f41",
@@ -2072,7 +2180,8 @@
    "link": "https://iitbhu.ac.in/contents/institute/2026/project/project_jrf_phe_ganga.pdf",
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "9ac22801f41232df",
@@ -2091,7 +2200,8 @@
    "link": "https://iitbhu.ac.in/contents/institute/2026/project/project_jrf_apm_analysis.pdf",
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "905236ae3588f71a",
@@ -2110,7 +2220,8 @@
    "link": "https://iitbhu.ac.in/contents/institute/2026/project/project_jrf_apd_zero_energy.pdf",
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "de292bd4fb1c777f",
@@ -2129,7 +2240,8 @@
    "link": "https://iitbhu.ac.in/contents/institute/2026/project/project_ece_srf_enabled.pdf",
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "f5ef0de1f0ab7cb6",
@@ -2148,7 +2260,8 @@
    "link": "https://iitbhu.ac.in/contents/institute/2026/project/project_jrf_bce_stimuli.pdf",
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "fed242d976da0a24",
@@ -2167,7 +2280,8 @@
    "link": "https://iitbhu.ac.in/contents/institute/2026/project/project_civ_slcr.pdf",
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "23d393b586d8d905",
@@ -2186,7 +2300,8 @@
    "link": "https://iitbhu.ac.in/contents/institute/2026/project/project_jrf_cer_fuel.pdf",
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "c6b3eede535dca29",
@@ -2205,7 +2320,8 @@
    "link": "https://iitbhu.ac.in/contents/institute/2026/project/project_jrf_cer_coe.pdf",
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "7adb784f4ffb6278",
@@ -2224,7 +2340,8 @@
    "link": "https://iitbhu.ac.in/contents/institute/2026/project/project_ra_cer_coe.pdf",
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "8024555e2421ff98",
@@ -2243,7 +2360,8 @@
    "link": "https://iitbhu.ac.in/contents/institute/2026/project/project_prs_phe_novel.pdf",
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "f7dafddfbd146b1a",
@@ -2262,7 +2380,8 @@
    "link": "https://iitbhu.ac.in/contents/institute/2026/project/project_prs_bme_triazole.pdf",
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "bfe7db4fae124d23",
@@ -2281,7 +2400,8 @@
    "link": "https://iitbhu.ac.in/contents/institute/2026/project/project_cse_pa_triple.pdf",
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "972df940d23c6788",
@@ -2300,7 +2420,8 @@
    "link": "https://iitbhu.ac.in/contents/institute/2026/project/project_bme_prs_non_medical.pdf",
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "f3ac58538b59978b",
@@ -2319,7 +2440,8 @@
    "link": "https://iitbhu.ac.in/contents/institute/2026/project/project_pra_bme_icmr.pdf",
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "46cba396a27c0f2e",
@@ -2338,7 +2460,8 @@
    "link": "https://iitbhu.ac.in/contents/institute/2026/project/project_jrf_bce_device.pdf",
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "ab3da90d4f977f40",
@@ -2357,7 +2480,8 @@
    "link": "https://iitbhu.ac.in/contents/institute/2026/project/project_jrf_cse_network.pdf",
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "db399f8bbbbd8654",
@@ -2376,7 +2500,8 @@
    "link": "https://iitbhu.ac.in/contents/institute/2026/project/project_pa_che_green.pdf",
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "0e5c460ddf43708c",
@@ -2395,7 +2520,8 @@
    "link": "https://iitbhu.ac.in/contents/institute/2026/project/project_jrf_cse_traffic.pdf",
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "7cc86d1e56a42ef3",
@@ -2414,7 +2540,8 @@
    "link": "https://iitbhu.ac.in/sites/default/files/institute/2026/project/project_jrf_met_molten.pdf",
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "e56cef35de3bdd05",
@@ -2433,7 +2560,8 @@
    "link": "https://iitbhu.ac.in/contents/institute/2026/project/project_ra_met_molten.pdf",
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "29a9678533ee84da",
@@ -2452,7 +2580,8 @@
    "link": "https://iitbhu.ac.in/contents/institute/2026/project/project_srf_phe_protac.pdf",
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "482974be3f902190",
@@ -2471,7 +2600,8 @@
    "link": "https://iitbhu.ac.in/contents/institute/2026/project/project_srf_phe_protac_form.pdf",
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "7356f2f6df7e625c",
@@ -2490,7 +2620,8 @@
    "link": "https://iitbhu.ac.in/contents/institute/2026/project/project_jrf_che_mineral.pdf",
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "4d6bae352f82e592",
@@ -2509,7 +2640,8 @@
    "link": "https://iitbhu.ac.in/contents/institute/2026/project/project_jrf_cse_finance.pdf",
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "eb7a630a3b9a392c",
@@ -2528,7 +2660,8 @@
    "link": "https://iitbhu.ac.in/contents/institute/2026/project/project_cse_jrf_qu_gen_nqm_002.pdf",
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "05c35058860e2def",
@@ -2547,7 +2680,8 @@
    "link": "https://iitbhu.ac.in/contents/institute/2026/project/project_cse_jrf_qu_gen_nqm_002_application_form.docx",
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "b18ba9196e50beda",
@@ -2566,7 +2700,8 @@
    "link": "https://iitbhu.ac.in/contents/institute/2026/project/project_eee_jra_upcst_arupkr.pdf",
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "1a4d2ac926d88407",
@@ -2585,7 +2720,8 @@
    "link": "https://iitbhu.ac.in/contents/institute/2026/project/project_pa_enhance_bce.pdf",
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "891d8dc3962456ba",
@@ -2604,7 +2740,8 @@
    "link": "https://iitbhu.ac.in/contents/institute/2026/project/project_jrf_solid_civ.pdf",
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "da5d365aaf8ebf6e",
@@ -2623,7 +2760,8 @@
    "link": "https://iitbhu.ac.in/contents/institute/2026/project/project_jra_ece_system.pdf",
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "67d7bdcfbbe07c54",
@@ -2642,7 +2780,8 @@
    "link": "https://iitbhu.ac.in/contents/institute/2025/project/project_jrf_mst_tropical.pdf",
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "d8002f3575ff978a",
@@ -2661,7 +2800,8 @@
    "link": "https://iitbhu.ac.in/contents/institute/2026/project/project_jrf_phy_dynamics.pdf",
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "337548063c0638c2",
@@ -2680,7 +2820,8 @@
    "link": "https://iitbhu.ac.in/contents/institute/2026/project/project_jra_cse_loco.pdf",
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "fe3951b7f91ba23a",
@@ -2699,7 +2840,8 @@
    "link": "https://iitbhu.ac.in/contents/institute/2026/project/project_jrf_cse_crew.pdf",
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "050a387f51ee59ed",
@@ -2718,7 +2860,8 @@
    "link": "https://iitbhu.ac.in/contents/institute/2026/project/project_jrf_cer_nonoxide.pdf",
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "b31a9fa19dbbbadb",
@@ -2737,7 +2880,8 @@
    "link": "https://iitbhu.ac.in/contents/institute/2026/project/project_pa_phy_cell.pdf",
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "6b51b3f01a9ba0c9",
@@ -2756,7 +2900,8 @@
    "link": "https://iitbhu.ac.in/contents/institute/2026/project/project_ra_hss_indigenous.pdf",
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "f1192406a1958388",
@@ -2775,7 +2920,8 @@
    "link": "https://iitbhu.ac.in/contents/institute/2026/project/ra_hss_pathshalas_corrigendum.pdf",
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "c4a8ebe0eb961f4c",
@@ -2794,7 +2940,8 @@
    "link": "https://iitbhu.ac.in/contents/institute/2026/project/project_ape_cse_grain.pdf",
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "bb7e48651785628a",
@@ -2813,7 +2960,8 @@
    "link": "https://iitbhu.ac.in/contents/institute/2026/project/project_ps_eee_tropical.pdf",
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "c81f1419b1a1b1c0",
@@ -2832,7 +2980,8 @@
    "link": "https://iitbhu.ac.in/contents/institute/2026/project/project_jrf_bme_discover.pdf",
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "b69769515842d70b",
@@ -2851,7 +3000,8 @@
    "link": "https://iitbhu.ac.in/contents/institute/2026/project/project_ra_civ_climate.pdf",
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "1c1c272cae82d002",
@@ -2870,7 +3020,8 @@
    "link": "https://iitbhu.ac.in/contents/institute/2026/project/project_jrf_civ_layers.pdf",
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "da06893b377931de",
@@ -2889,7 +3040,8 @@
    "link": "https://iitbhu.ac.in/contents/institute/2026/project/project_ra_mec_oxy_steam.pdf",
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "a5f477a3a15eca30",
@@ -2908,7 +3060,8 @@
    "link": "https://iitbhu.ac.in/contents/che/img/people/project_jrf_cse_analysis.pdf",
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "9cf1bce2d30ad957",
@@ -2927,7 +3080,8 @@
    "link": "https://iitbhu.ac.in/sites/default/files/che/img/people/project_form_jrf_cse_analysis.docx",
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "a288364caca7f6ca",
@@ -2946,7 +3100,8 @@
    "link": "https://iitbhu.ac.in/contents/institute/2026/project/project_jrf_mec_microwave.pdf",
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "6e22293ac7a18fd7",
@@ -2965,7 +3120,8 @@
    "link": "https://rnd.iitb.ac.in/sites/default/files/2026-12/Results%20IRCCEXT2122026.pdf",
    "source_page": "https://rnd.iitb.ac.in/jobs",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "4b9f011aba3794ce",
@@ -2984,7 +3140,8 @@
    "link": "https://rnd.iitb.ac.in/sites/default/files/2026-11/Results%20IRCCEXT2452026.pdf",
    "source_page": "https://rnd.iitb.ac.in/jobs",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "57defb6bd73670e9",
@@ -3003,7 +3160,8 @@
    "link": "https://rnd.iitb.ac.in/sites/default/files/2026-03/Results%20of%20project%20assistant.pdf",
    "source_page": "https://rnd.iitb.ac.in/jobs",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "5a2ae3694a30a4fe",
@@ -3022,7 +3180,8 @@
    "link": "https://rnd.iitb.ac.in/sites/default/files/2026-03/Results_IRCCEXT4212025.pdf",
    "source_page": "https://rnd.iitb.ac.in/jobs",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "5200e5fc4b964ac1",
@@ -3041,7 +3200,8 @@
    "link": "https://rnd.iitb.ac.in/sites/default/files/2026-03/2835_001.pdf",
    "source_page": "https://rnd.iitb.ac.in/jobs",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "828817ebf8ba68ea",
@@ -3060,7 +3220,8 @@
    "link": "https://rnd.iitb.ac.in/sites/default/files/2026-02/Selected%20Candidate%20for%20the%20post%20of%20Project%20Assistant%20against%20advertisement%20no.%20IRCCEXT3862025.pdf",
    "source_page": "https://rnd.iitb.ac.in/jobs",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "062db2271118bfca",
@@ -3079,7 +3240,8 @@
    "link": "https://iitr.ac.in/Academics/Admission.html",
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "f92a020148602747",
@@ -3098,7 +3260,8 @@
    "link": "https://iitr.ac.in/Academics/Admission To Undergraduate Programmes.html",
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "074e4ae4c015c573",
@@ -3117,7 +3280,8 @@
    "link": "https://iitr.ac.in/Academics/Admission To Postgraduate Programmes.html",
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "1523e3384e97abc9",
@@ -3136,7 +3300,8 @@
    "link": "https://iitr.ac.in/Academics/Admission To Doctoral Programmes.html",
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "b65abdce872cf2c1",
@@ -3155,7 +3320,8 @@
    "link": "https://iitr.ac.in/Careers/index.html",
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "8f739ed29e261826",
@@ -3174,7 +3340,8 @@
    "link": "https://spark.iitr.ac.in",
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "c6dd295121ab734a",
@@ -3193,7 +3360,8 @@
    "link": "https://iitr.ac.in/Administration/DOFA-New/Faculty%20Recruitment/Latest%20Advertisements.html",
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "87ec20acebd406ec",
@@ -3212,7 +3380,8 @@
    "link": "https://iitr.ac.in/Careers/Other job openings/index.html",
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "72a4bc27020774d0",
@@ -3231,7 +3400,8 @@
    "link": "https://iitr.ac.in/Careers/Other job openings/Non-Teaching Jobs.html",
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "e2c0e2588b62849a",
@@ -3250,7 +3420,8 @@
    "link": "https://iitr.ac.in/Careers/Other job openings/Post Doctoral Fellowship Position.html",
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "42097adf9ba52f69",
@@ -3269,7 +3440,8 @@
    "link": "https://iitr.ac.in/Careers/Project Jobs.html",
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "bf0c83af6631c7f6",
@@ -3288,7 +3460,8 @@
    "link": "https://iitr.ac.in/Careers/static/Project_Jobs/HY/2026/adv09122026.pdf",
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "b07adb7fff1fd517",
@@ -3307,7 +3480,8 @@
    "link": "https://iitr.ac.in/Careers/static/Project_Jobs/HY/2026/adv081220261.pdf",
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "6ceefebb5e4adb1f",
@@ -3326,7 +3500,8 @@
    "link": "https://iitr.ac.in/Careers/static/Project_Jobs/2026/adv021220262.pdf",
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "8fa5772f73760b34",
@@ -3345,7 +3520,8 @@
    "link": "https://iitr.ac.in/Careers/static/Project_Jobs/HRE/2026/adv021220263.pdf",
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "90c3a4c46e4e9cc5",
@@ -3364,7 +3540,8 @@
    "link": "https://iitr.ac.in/Careers/static/Project_Jobs/PH/2026/adv02122026.pdf",
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "bb52a309eb0ee666",
@@ -3383,7 +3560,8 @@
    "link": "https://iitr.ac.in/Careers/static/Project_Jobs/ECE/2025/adv100720252.pdf",
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "24b8f6973d793984",
@@ -3402,7 +3580,8 @@
    "link": "https://iitr.ac.in/Careers/static/Project_Jobs/HY/2024/adv05112024.pdf",
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "c431eac9840d55c7",
@@ -3421,7 +3600,8 @@
    "link": "https://iitr.ac.in/Careers/static/Project_Jobs/PH/2024/adv230920242.pdf",
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "1bd490730bcdd759",
@@ -3440,7 +3620,8 @@
    "link": "https://iitr.ac.in/Careers/static/Project_Jobs/HY/2024/adv07092024.pdf",
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "dcf8af6ce170b6b4",
@@ -3459,7 +3640,8 @@
    "link": "https://iitr.ac.in/Careers/static/Project_Jobs/ICED/2024/adv280820245.pdf",
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "1154d358217618ed",
@@ -3478,7 +3660,8 @@
    "link": "https://iitr.ac.in/Careers/static/Project_Jobs/HY/2024/adv070920242.pdf",
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "cf7ada7876bc459f",
@@ -3497,7 +3680,8 @@
    "link": "https://www.iiserkol.ac.in/web/advertisements",
    "source_page": "https://www.iiserkol.ac.in/web/advertisements",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "76014f7b4a2b74f0",
@@ -3516,7 +3700,8 @@
    "link": "https://files.iiitk.ac.in/uploads/recruitment/2026/Contract/Notification_Library_Trainee_26.pdf",
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "3786f009bac39973",
@@ -3535,7 +3720,8 @@
    "link": "https://files.iiitk.ac.in/uploads/recruitment/2026/Contract/Application_Library_Trainee_IIITDMK.pdf",
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "3a4d246d618da20d",
@@ -3554,7 +3740,8 @@
    "link": "https://files.iiitk.ac.in/uploads/recruitment/2026/project/Drone_PMU-Adv-Nov2026.pdf",
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "14d7240670e07f3e",
@@ -3573,7 +3760,8 @@
    "link": "https://forms.gle/BNb5K2X9hwJ61Cdr9",
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "54eb67f7668c05ee",
@@ -3592,7 +3780,8 @@
    "link": "https://files.iiitk.ac.in/uploads/recruitment/2026/project/JRF%20Adv_IIITDM%20Kurnool_ANRF.pdf",
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "16bd2796caa1e113",
@@ -3611,7 +3800,8 @@
    "link": "https://files.iiitk.ac.in/uploads/recruitment/2026/c2s_advertisement.pdf",
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "000a9514771de424",
@@ -3630,7 +3820,8 @@
    "link": "https://files.iiitk.ac.in/uploads/recruitment/2026/project/Drone_PMU-Adv.pdf",
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "12e6aa0ad8d73967",
@@ -3649,7 +3840,8 @@
    "link": "https://forms.gle/ZbZdNk9EMyy9ARc5A",
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "a872de8bb81d9d62",
@@ -3668,7 +3860,8 @@
    "link": "https://files.iiitk.ac.in/uploads/recruitment/2026/project/Advertisement_GNC_2026_june.pdf",
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "6813211953e87612",
@@ -3687,7 +3880,8 @@
    "link": "https://files.iiitk.ac.in/uploads/recruitment/2026/project/Application_form_project staff _MEITY_ June 2026.docx",
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "1e0f2a025eebafd3",
@@ -3706,7 +3900,8 @@
    "link": "https://files.iiitk.ac.in/uploads/recruitment/2026/project/JRF_Advertisement-ISRO_RESPOND.pdf",
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "f9489776d9d77cf4",
@@ -3725,7 +3920,8 @@
    "link": "https://files.iiitk.ac.in/uploads/recruitment/2026/project/JRF_Application_RESPOND.docx",
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "779be86cb087fccb",
@@ -3744,7 +3940,8 @@
    "link": "https://files.iiitk.ac.in/uploads/recruitment/2026/project/ARDB_Project_JRF_Advt_June_2026.pdf",
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "41fb4c6a250658f7",
@@ -3763,7 +3960,8 @@
    "link": "https://files.iiitk.ac.in/uploads/recruitment/2026/project/ARDB_Project_JRF_Advt_June_2026_Appn.pdf",
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "630c5679aeaee0bb",
@@ -3782,7 +3980,8 @@
    "link": "https://files.iiitk.ac.in/uploads/recruitment/2026/project/Advrt.pdf",
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "59d54b16a6a7c233",
@@ -3801,7 +4000,8 @@
    "link": "https://files.iiitk.ac.in/uploads/recruitment/2026/project/Application-MeitY.docx",
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "af91a9cd61fd49b2",
@@ -3820,7 +4020,8 @@
    "link": "https://files.iiitk.ac.in/uploads/recruitment/2026/project/Advt_IHFC.pdf",
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "bb0f20c26661501e",
@@ -3839,7 +4040,8 @@
    "link": "https://files.iiitk.ac.in/uploads/recruitment/2026/project/Application%20Form.pdf",
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "23e3d2f2306a0157",
@@ -3858,7 +4060,8 @@
    "link": "https://files.iiitk.ac.in/uploads/recruitment/2026/project/Advertisement-IBITF-12May2026.pdf",
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "15a3098fe54038d4",
@@ -3877,7 +4080,8 @@
    "link": "https://files.iiitk.ac.in/uploads/recruitment/2026/project/Application-Form-IBITF-May2026.docx",
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "01bda1197c8dd2e0",
@@ -3896,7 +4100,8 @@
    "link": "https://files.iiitk.ac.in/uploads/recruitment/2026/project/RA_Advertisement.pdf",
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "baefa26546e8d78d",
@@ -3915,7 +4120,8 @@
    "link": "https://files.iiitk.ac.in/uploads/recruitment/2026/project/c2s_advertisement.pdf",
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "daefe1aff069bbda",
@@ -3934,7 +4140,8 @@
    "link": "https://files.iiitk.ac.in/uploads/recruitment/2026/project/1-PostDoc-MeitY-Project%20Recruitment-29Jan2026.pdf",
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "6ca07db29dec2ad6",
@@ -3953,7 +4160,8 @@
    "link": "https://files.iiitk.ac.in/uploads/recruitment/2026/project/2-JRF-PA-MeitY-Project%20Recruitment-2Feb2026.pdf",
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "140e62c0cbf4d15f",
@@ -3972,7 +4180,8 @@
    "link": "https://files.iiitk.ac.in/uploads/recruitment/2026/project/MeitY-ProjectRecruitment-16Jan2026.pdf",
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "c9fe9c6a58ecc443",
@@ -3991,7 +4200,8 @@
    "link": "https://files.iiitk.ac.in/uploads/recruitment/2025/project/F1-RA-JRF-PA-Recruitment31Dec2025-Advt.pdf",
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "29b5003ddf042c57",
@@ -4010,7 +4220,8 @@
    "link": "https://files.iiitk.ac.in/uploads/recruitment/2025/project/F2-RA-JRF-PA-Recruitment31Dec2025-Application.docx",
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "7155b9775502c8f4",
@@ -4029,7 +4240,8 @@
    "link": "https://files.iiitk.ac.in/uploads/recruitment/2025/project/IBITF-Advt-28Oct2025.pdf",
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "788982a0fd112b23",
@@ -4048,7 +4260,8 @@
    "link": "https://files.iiitk.ac.in/uploads/recruitment/2025/project/IBITF-Advt-28Oct2025-Application.pdf",
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "f974688f1e921ca1",
@@ -4067,7 +4280,8 @@
    "link": "https://files.iiitk.ac.in/uploads/recruitment/2025/project/MeitY-JRF-Advt-28Oct2025.pdf",
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "00b14664d4bb1817",
@@ -4086,7 +4300,8 @@
    "link": "https://files.iiitk.ac.in/uploads/recruitment/2025/project/MeitY-JRF-Advt-28Oct2025-Application.pdf",
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "c965d4c303e64a68",
@@ -4105,7 +4320,8 @@
    "link": "https://files.iiitk.ac.in/uploads/recruitment/2025/project/Advt-MeitY-ProjectRecruitment-21Oct2025.pdf",
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "7b83f9b4523e9036",
@@ -4124,7 +4340,8 @@
    "link": "https://files.iiitk.ac.in/uploads/recruitment/2025/project/Appln-MeitY-ProjectRecruitment-21Oct2025.pdf",
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "96125ad6a7e94909",
@@ -4143,7 +4360,8 @@
    "link": "https://files.iiitk.ac.in/uploads/recruitment/2025/project/Adv_STARS_2025.pdf",
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "447f4ebf46796f24",
@@ -4162,7 +4380,8 @@
    "link": "https://docs.google.com/forms/d/e/1FAIpQLSdQyVYizCa-fMlrW1XTHD3knVLKpbFf40eApG97KNZucaIqgg/viewform",
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "f5dc55c4cd076716",
@@ -4181,7 +4400,8 @@
    "link": "https://files.iiitk.ac.in/uploads/recruitment/2025/project/Adv_ICMAP_2025.pdf",
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "f33dcdd15aecc815",
@@ -4200,7 +4420,8 @@
    "link": "https://forms.gle/DpCFAttxDbQiuA487",
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "3e333c975a105033",
@@ -4219,7 +4440,8 @@
    "link": "https://files.iiitk.ac.in/uploads/recruitment/2025/project/MeitY-RA-JRF-PA-Advt-19082025.pdf",
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "61ca3c579a06f022",
@@ -4238,7 +4460,8 @@
    "link": "https://files.iiitk.ac.in/uploads/recruitment/2025/project/MeitY-RA-JRF-PA-App-19082025.docx",
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "5f2d44969142105d",
@@ -4257,7 +4480,8 @@
    "link": "https://files.iiitk.ac.in/uploads/recruitment/2025/project/PDF_recruitment.pdf",
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "545806b4f7cf020c",
@@ -4276,7 +4500,8 @@
    "link": "https://files.iiitk.ac.in/uploads/recruitment/2025/project/DASH-IBITH-RA-Recruitment_0725.pdf",
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "28c904962ac93622",
@@ -4295,7 +4520,8 @@
    "link": "https://files.iiitk.ac.in/uploads/recruitment/2025/project/DASH-IBITH-RA-Recruitment_0725_app.docx",
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "2139bc47d9376d19",
@@ -4314,7 +4540,8 @@
    "link": "https://files.iiitk.ac.in/uploads/recruitment/2025/project/gnc_advt.pdf",
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "8275b74c33e96b92",
@@ -4333,7 +4560,8 @@
    "link": "https://files.iiitk.ac.in/uploads/recruitment/2025/project/gnc_appl.docx",
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "449c99dae35c0280",
@@ -4352,7 +4580,8 @@
    "link": "https://files.iiitk.ac.in/uploads/recruitment/2025/project/JRF_Rec.pdf",
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "7516151d638318d5",
@@ -4371,7 +4600,8 @@
    "link": "https://forms.gle/5vZjXz5tpXirsN6M6",
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "3405b1d3d1aacea2",
@@ -4390,7 +4620,8 @@
    "link": "https://files.iiitk.ac.in/uploads/recruitment/2025/project/PMU-Rec-2025.pdf",
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "9e092413dce56d07",
@@ -4409,7 +4640,8 @@
    "link": "https://forms.gle/2uJmyEzE3kf223Lk9",
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "787a809621247de2",
@@ -4428,7 +4660,8 @@
    "link": "https://files.iiitk.ac.in/uploads/recruitment/2025/project/c2s_advertisement.pdf",
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "6d02b6552f56320c",
@@ -4447,7 +4680,8 @@
    "link": "https://files.iiitk.ac.in/uploads/recruitment/2025/project/DASH-IBITH-RA-Recruitment_0506.pdf",
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "9d83bf065c54c2dc",
@@ -4466,7 +4700,8 @@
    "link": "https://files.iiitk.ac.in/uploads/recruitment/2025/project/DASH-IBITH-RA-Recruitment_0506_app.docx",
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "542944e7af8cd092",
@@ -4485,7 +4720,8 @@
    "link": "https://ccmb.res.in/academics/",
    "source_page": "https://ccmb.res.in/jobs/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "599d8e7590d51212",
@@ -4504,7 +4740,8 @@
    "link": "https://ccmb.res.in/dept_people/?sub_id=106",
    "source_page": "https://ccmb.res.in/jobs/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "7c3156daadee3745",
@@ -4523,7 +4760,8 @@
    "link": "https://www.ccmb.res.in/campus-life/",
    "source_page": "https://ccmb.res.in/jobs/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "5ba2ac8cb1c30ed5",
@@ -4542,7 +4780,8 @@
    "link": "https://ccmb.res.in/job-notifications/?category=faculty",
    "source_page": "https://ccmb.res.in/jobs/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "85cc1a5c789bc46e",
@@ -4561,7 +4800,8 @@
    "link": "https://ccmb.res.in/job-notifications/?category=regular",
    "source_page": "https://ccmb.res.in/jobs/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "827ec1ccf855492f",
@@ -4580,7 +4820,8 @@
    "link": "https://ccmb.res.in/job-notifications/?category=project",
    "source_page": "https://ccmb.res.in/jobs/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "594d99833000f6d2",
@@ -4599,7 +4840,8 @@
    "link": "https://ccmb.res.in/job-notifications/?category=others",
    "source_page": "https://ccmb.res.in/jobs/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "ccba38021f7d29b1",
@@ -4618,7 +4860,8 @@
    "link": "https://clri.org/WriteReadData/Opportunity/1540554701NotifiSelection0-20262.pdf",
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "bb5ce2b19202a04f",
@@ -4637,7 +4880,8 @@
    "link": "https://clri.org/WriteReadData/Opportunity/1607852917Notification%20of%20Selection%20-%20Notification%20No.11-2026.pdf",
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "3ca22527be48cb3d",
@@ -4656,7 +4900,8 @@
    "link": "https://clri.org/WriteReadData/Opportunity/346676871Notification%20of%20Selection%20-%20Notification%20No.%2007-2026-1.pdf",
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "6d26d54a8c1ef57c",
@@ -4675,7 +4920,8 @@
    "link": "https://clri.org/WriteReadData/Opportunity/1975036092Notification%20of%20Selection%20-%2006-2026.pdf",
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "53827967faba897b",
@@ -4694,7 +4940,8 @@
    "link": "https://clri.org/WriteReadData/Opportunity/221053280Notifi09-2026.pdf",
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "be34e9b1b3e44669",
@@ -4713,7 +4960,8 @@
    "link": "https://clri.org/WriteReadData/Opportunity/1882537768Notification%20No.09-2026-1.pdf",
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "55587026ed59bc6d",
@@ -4732,7 +4980,8 @@
    "link": "https://clri.org/WriteReadData/Opportunity/189357839211-06AddNotification06-2026.pdf",
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "87dcaf07d81d2d56",
@@ -4751,7 +5000,8 @@
    "link": "https://clri.org/WriteReadData/Opportunity/621296366Addendum%20Signed%20Final-1.pdf",
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "32bd8d9f2a95eeee",
@@ -4770,7 +5020,8 @@
    "link": "https://clri.org/WriteReadData/Opportunity/462484349notification%20with%20application%20form-1.pdf",
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "4f0e4fb0655975f0",
@@ -4789,7 +5040,8 @@
    "link": "https://clri.org/WriteReadData/Opportunity/796738854FinalResults-01-07-2026-PA1.pdf",
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "dcc366429430c018",
@@ -4808,7 +5060,8 @@
    "link": "https://clri.org/WriteReadData/Opportunity/193338217RC-Kol-FIn-Resu-Proj_30-06-2026.pdf",
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "fb9d206e079df326",
@@ -4827,7 +5080,8 @@
    "link": "https://clri.org/WriteReadData/Opportunity/836248739PA-I-RC-JAl-30-06-2026.pdf",
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "fd88961373343be7",
@@ -4846,7 +5100,8 @@
    "link": "https://clri.org/WriteReadData/Opportunity/2070312490Notfication%2003-2026-Result%20Declaration.pdf",
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "58030e35151a4e4e",
@@ -4865,7 +5120,8 @@
    "link": "https://clri.org/WriteReadData/Opportunity/1023311799Corrigendum-RC-Kol-13-5-26.pdf",
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "8d39560a24d929d3",
@@ -4884,7 +5140,8 @@
    "link": "https://clri.org/WriteReadData/Opportunity/506905375Result%20Notification_01-2026.pdf",
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "457187a3c77c1b2d",
@@ -4903,7 +5160,8 @@
    "link": "https://clri.org/WriteReadData/Opportunity/418189829Notification%20No.%2001-02026.pdf",
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "58100538b4d5b783",
@@ -4922,7 +5180,8 @@
    "link": "https://clri.org/WriteReadData/Opportunity/1338378613Result-kan-uiy.pdf",
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "959092845ee638d9",
@@ -4941,7 +5200,8 @@
    "link": "https://clri.org/WriteReadData/Opportunity/177585392105-2025%20-%20Written%20Test%20Result.pdf",
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "bcba0d5951f2f4ed",
@@ -4960,7 +5220,8 @@
    "link": "https://clri.org/WriteReadData/Opportunity/152690608Corrigendum.pdf",
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "5dc123e686713437",
@@ -4979,7 +5240,8 @@
    "link": "https://clri.org/WriteReadData/Opportunity/1630600519Addendum.pdf",
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "1c8f0f091e8ead08",
@@ -4998,7 +5260,8 @@
    "link": "https://clri.org/WriteReadData/Opportunity/1167659362Notification%20No.07-2025_Merged.pdf",
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "f03bb99299137fc6",
@@ -5017,7 +5280,8 @@
    "link": "https://clri.org/WriteReadData/Opportunity/329633939Notification_06-2025_Bilingual_Merged.pdf",
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "fb4db348310cc841",
@@ -5036,7 +5300,8 @@
    "link": "https://clri.org/WriteReadData/Opportunity/284696589Notification%2005-2025%20along%20with%20Application.pdf",
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "332c17cc1f1b2a90",
@@ -5055,7 +5320,8 @@
    "link": "https://clri.org/WriteReadData/Opportunity/1812486771Notification%20of%20WRITTEN%20TEST%20RESULT.pdf",
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "3ee6f3f2a2490d9d",
@@ -5074,7 +5340,8 @@
    "link": "https://clri.org/WriteReadData/Opportunity/2119921513Notification%20of%20FINAL%20Selection%20-%2003-25.pdf",
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "7f149d946e403500",
@@ -5093,7 +5360,8 @@
    "link": "https://clri.org/WriteReadData/Opportunity/1851076680Notification%20No.04-2025.pdf",
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "db3047c83190c6dd",
@@ -5112,7 +5380,8 @@
    "link": "https://clri.org/WriteReadData/Opportunity/1628187970Notification%20No.03-2025.pdf",
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "30ce254f0adc0326",
@@ -5131,7 +5400,8 @@
    "link": "https://clri.org/WriteReadData/Opportunity/77806592320250529141638712.pdf",
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "36a2756226d0d687",
@@ -5150,7 +5420,8 @@
    "link": "https://clri.org/WriteReadData/Opportunity/5294502820250529141638712.pdf",
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "aaf874c61c03dcd4",
@@ -5169,7 +5440,8 @@
    "link": "https://clri.org/WriteReadData/Opportunity/2029529830Notification%2002-2025_Results.pdf",
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "7f915755dc1c8728",
@@ -5188,7 +5460,8 @@
    "link": "https://clri.org/WriteReadData/Opportunity/90635752120250428144833098.pdf",
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "94c018fd9285e32a",
@@ -5207,7 +5480,8 @@
    "link": "https://clri.org/WriteReadData/Opportunity/1473449391Notification%20No.02-2025.pdf",
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "0318b3da32edefb1",
@@ -5226,7 +5500,8 @@
    "link": "https://clri.org/WriteReadData/Opportunity/936391352Notification%20of%20result.pdf",
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "0f8bd6a7b5445eb4",
@@ -5245,7 +5520,8 @@
    "link": "https://clri.org/WriteReadData/Opportunity/1830446738Notification%20of%20Result_no1_2025.pdf",
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "100b96c866017df7",
@@ -5264,7 +5540,8 @@
    "link": "https://clri.org/WriteReadData/Opportunity/599191537Notification%20No.01-2025.pdf",
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "aec4d6f6f4adf582",
@@ -5283,7 +5560,8 @@
    "link": "https://clri.org/WriteReadData/Opportunity/767042101Notification%20No%2013-2024.pdf",
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "890c54f72cacf4e7",
@@ -5302,7 +5580,8 @@
    "link": "https://clri.org/WriteReadData/Opportunity/435464266DOC082224-08222024095910.pdf",
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "257a7c1a88f6f261",
@@ -5321,7 +5600,8 @@
    "link": "https://clri.org/WriteReadData/Opportunity/505623291Result%20Notification%20-%2010-2024.pdf",
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "1d298d984e24e1d5",
@@ -5340,7 +5620,8 @@
    "link": "https://clri.org/WriteReadData/Opportunity/1831036430Notification%20No.09-2024.pdf",
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "68bdc467ce97800e",
@@ -5359,7 +5640,8 @@
    "link": "https://clri.org/WriteReadData/Opportunity/1690656650CLRI%20Notification%20No.07-2024.pdf",
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "023700dec7c97dc8",
@@ -5378,7 +5660,8 @@
    "link": "https://clri.org/WriteReadData/Opportunity/1911359803Notification%20No.06-2024.pdf",
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "cbd318628df83585",
@@ -5397,7 +5680,8 @@
    "link": "https://clri.org/WriteReadData/Opportunity/2070555684Notification%20No.05-2024.pdf",
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "4e126ac9efd00608",
@@ -5416,7 +5700,8 @@
    "link": "https://clri.org/WriteReadData/Opportunity/490346616Notification%20No.04-2024.pdf",
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "7f7c42af5950c084",
@@ -5435,7 +5720,8 @@
    "link": "https://clri.org/WriteReadData/Opportunity/1082971713Notification%20of%20Selection%20_%20Notification%20No.03-2024.pdf",
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "8f073e08527302f9",
@@ -5454,7 +5740,8 @@
    "link": "https://clri.org/WriteReadData/Opportunity/272191513Notification%20of%20Selection%20-%20Notification%20No.02-2024.pdf",
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "756f10ba2789007a",
@@ -5473,7 +5760,8 @@
    "link": "https://clri.org/WriteReadData/Opportunity/1445854643Notification%20No.03-2024.pdf",
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "47a8d8164756a9ce",
@@ -5492,7 +5780,8 @@
    "link": "https://clri.org/WriteReadData/Opportunity/836443563Notification%20No%201.pdf",
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "40b054e540e82120",
@@ -5511,7 +5800,8 @@
    "link": "https://clri.org/WriteReadData/Opportunity/1996338149CLRI%20Notification%20No.10-2023.pdf",
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "034bc41dc6f2df53",
@@ -5530,7 +5820,8 @@
    "link": "https://clri.org/WriteReadData/Opportunity/1791184598Notification%20of%20Selection%20-%20Notification%20No.08-2023.pdf",
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "77d296abd09f873b",
@@ -5549,7 +5840,8 @@
    "link": "https://clri.org/WriteReadData/Opportunity/1051374476Notification-No.09_2023.pdf",
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "97c29c088736decf",
@@ -5568,7 +5860,8 @@
    "link": "https://clri.org/WriteReadData/Opportunity/2133747829Notification%20No.08-2023%20-%20Bilingual%20(1).pdf",
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "3f5c503ae9e55abd",
@@ -5587,7 +5880,8 @@
    "link": "https://clri.org/WriteReadData/Opportunity/781569539Notification%20of%20Selection%20-%20Notification%20No.05-2023.pdf",
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "1ba0a8f587151948",
@@ -5606,7 +5900,8 @@
    "link": "https://clri.org/WriteReadData/Opportunity/369732000Notification%20No.05-2023.pdf",
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "f16e9b9f84814ea1",
@@ -5625,7 +5920,8 @@
    "link": "https://clri.org/WriteReadData/Opportunity/1552994170Notification%20of%20Selection_Notification%20No.04-2023.pdf",
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "dcbe15cafc995dca",
@@ -5644,7 +5940,8 @@
    "link": "https://clri.org/WriteReadData/Opportunity/1992693981Notification%20of%20Selection%20-%20Notification%20No.03-2023.pdf",
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "75f319d26fd447bf",
@@ -5663,7 +5960,8 @@
    "link": "https://clri.org/WriteReadData/Opportunity/877236688Notification%20No.04-2023.pdf",
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "09fe909509ef24a5",
@@ -5682,7 +5980,8 @@
    "link": "https://clri.org/WriteReadData/Opportunity/1767316312Notification%20No.03-2023.pdf",
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "0f8274942540b414",
@@ -5701,7 +6000,8 @@
    "link": "https://clri.org/WriteReadData/Opportunity/1080705369Notification%20of%20Selection%20-%20Notification%20No.02-2023.pdf",
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "80697e3b1bea3d81",
@@ -5720,7 +6020,8 @@
    "link": "https://clri.org/WriteReadData/Opportunity/1721699276Notification%20No.02-2023.pdf",
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "dcc024086cfdf071",
@@ -5739,7 +6040,8 @@
    "link": "https://clri.org/WriteReadData/Opportunity/1501810508Notification%20of%20Selection%20-%20Notification%20No.14-2022.pdf",
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "4b66e0820d21a64b",
@@ -5758,7 +6060,8 @@
    "link": "https://www.neist.res.in/public/storage/pdfs/07laU9g83MP0sYbGoBVjPQvx2V3ZipT2NKsIibH4.pdf",
    "source_page": "https://www.neist.res.in/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "fa8f8384f23186df",
@@ -5777,7 +6080,8 @@
    "link": "https://www.icmr.gov.in/icmrobject/uploads/WhatsNew/1796619742_shortlistingresultjan-2027session-finaltoupload.pdf",
    "source_page": "https://www.icmr.gov.in/employment-opportunities",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "6a15e1022a657801",
@@ -5796,7 +6100,8 @@
    "link": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1797325383_document435.pdf",
    "source_page": "https://www.icmr.gov.in/employment-opportunities",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "e122d1834e8e2ea3",
@@ -5815,7 +6120,8 @@
    "link": "https://www.jnu.ac.in/node/159898583",
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "faf26c3438ff9b3f",
@@ -5834,7 +6140,8 @@
    "link": "https://www.jnu.ac.in/node/159898558",
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "4a57e040ab42b44a",
@@ -5853,7 +6160,8 @@
    "link": "https://www.jnu.ac.in/node/159898504",
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "1851b2bb6bd72954",
@@ -5872,7 +6180,8 @@
    "link": "https://www.jnu.ac.in/node/159898489",
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "3432c47469393374",
@@ -5891,7 +6200,8 @@
    "link": "https://www.jnu.ac.in/node/159898466",
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "c6da05524ee9e423",
@@ -5910,7 +6220,8 @@
    "link": "https://www.jnu.ac.in/node/159898448",
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "5b252128f054a2fd",
@@ -5929,7 +6240,8 @@
    "link": "https://www.jnu.ac.in/node/159898050",
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "8236112fab7e982b",
@@ -5948,7 +6260,8 @@
    "link": "https://www.jnu.ac.in/node/159898024",
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "be96e029a5ca030b",
@@ -5967,7 +6280,8 @@
    "link": "https://www.jnu.ac.in/node/159898002",
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "284c0b3515503dbc",
@@ -5986,7 +6300,8 @@
    "link": "https://www.jnu.ac.in/node/159897924",
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "92781dbd2246ff35",
@@ -6005,7 +6320,8 @@
    "link": "https://www.jnu.ac.in/node/159897908",
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "e9e63e160f618acf",
@@ -6024,7 +6340,8 @@
    "link": "https://www.jnu.ac.in/node/159897884",
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "e3f0a6057cb15ff6",
@@ -6043,7 +6360,8 @@
    "link": "https://www.jnu.ac.in/node/159897883",
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "495f6174bd87573f",
@@ -6062,7 +6380,8 @@
    "link": "https://www.jnu.ac.in/node/159897870",
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "dd66102cbb31cea2",
@@ -6081,7 +6400,8 @@
    "link": "https://www.jnu.ac.in/node/159897865",
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "d6f1b50b6596f001",
@@ -6100,7 +6420,8 @@
    "link": "https://www.jnu.ac.in/node/159897864",
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "c54d188ff10362f0",
@@ -6119,7 +6440,8 @@
    "link": "https://www.jnu.ac.in/node/159897860",
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "0d2d863d0c26f2ff",
@@ -6138,7 +6460,8 @@
    "link": "https://www.jnu.ac.in/node/159897577",
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "066bea508108448e",
@@ -6157,7 +6480,8 @@
    "link": "https://www.jnu.ac.in/node/159897567",
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "e4740b61b2b3ad5b",
@@ -6176,7 +6500,8 @@
    "link": "https://www.jnu.ac.in/node/159897565",
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "9216c7c5e4f9a79c",
@@ -6195,7 +6520,8 @@
    "link": "https://www.jnu.ac.in/node/159897541",
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "fd68319c65c8e973",
@@ -6214,7 +6540,8 @@
    "link": "https://www.jnu.ac.in/node/159897537",
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "815bf3f7bf0dcaea",
@@ -6233,7 +6560,8 @@
    "link": "https://www.jnu.ac.in/node/159897507",
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "67f558627113ffad",
@@ -6252,7 +6580,8 @@
    "link": "https://www.jnu.ac.in/node/159897486",
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "468793c602a8a4a2",
@@ -6271,7 +6600,8 @@
    "link": "https://www.jnu.ac.in/node/159897475",
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "cb3caa42c5400013",
@@ -6290,7 +6620,8 @@
    "link": "https://www.jnu.ac.in/node/159897470",
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "8d26a570a7d01b0d",
@@ -6309,7 +6640,8 @@
    "link": "https://www.jnu.ac.in/node/159897155",
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "aabc8805156ebe24",
@@ -6328,7 +6660,8 @@
    "link": "https://www.jnu.ac.in/node/159897138",
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "3115ca7534dba04d",
@@ -6347,7 +6680,8 @@
    "link": "https://gbu.edu.in/wp-content/uploads/2026/11/JRF-polyP2nd-advertisement-post-1-30112026.pdf",
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "f470d03728fe9336",
@@ -6366,7 +6700,8 @@
    "link": "https://docs.google.com/forms/d/e/1FAIpQLSfJLfGzf2533TNEnq4u-nf4ieciRMjR8VwuHqWXXkvucwqBqw/viewform",
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "5bfe6873503a5318",
@@ -6385,7 +6720,8 @@
    "link": "https://gbu.edu.in/wp-content/uploads/2026/11/JRF-BIOE3-advertisement-post-1-28112026.pdf",
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "3e0d4d87c167d814",
@@ -6404,7 +6740,8 @@
    "link": "https://docs.google.com/forms/d/1VJi7O0LJMJwCj9waXgh9xTP956_YWPpjcjssXApf7_A/viewform?edit_requested=true",
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "8c302bfa59812196",
@@ -6423,7 +6760,8 @@
    "link": "https://gbu.edu.in/wp-content/uploads/2026/11/DBT_Advertisement_GS_NAK-20112026.pdf",
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "b1a68e8baebc4349",
@@ -6442,7 +6780,8 @@
    "link": "https://docs.google.com/forms/d/e/1FAIpQLSdkiRtcZJ5tnohn045VxDa2qHu2nxBzjWeCDn9y55PA-KtJuA/viewform",
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "e87cf809a3a52311",
@@ -6461,7 +6800,8 @@
    "link": "https://gbu.edu.in/wp-content/uploads/2026/11/SRF_PA-I_Advertisement_DBT_Psychiatric_PGx_GBU-19112026.pdf",
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "67199f9333d07c0c",
@@ -6480,7 +6820,8 @@
    "link": "https://docs.google.com/forms/d/e/1FAIpQLSf6fwGqyw24kTOAuXC3YYyJv67IxEpLz0xvWL87urh37jmdmQ/viewform",
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "5b6c4ddc69368d14",
@@ -6499,7 +6840,8 @@
    "link": "https://gbu.edu.in/wp-content/uploads/2026/11/JRF-advertisement-JRF-01_DFA-19112026.pdf",
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "b46ce07e8770f1a4",
@@ -6518,7 +6860,8 @@
    "link": "https://docs.google.com/forms/d/e/1FAIpQLScb7stAVUD_7-B-ib10cKTU29SmdD6ShPLD-YmRs6Ca-VjgIA/viewform",
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "81db53481baceab2",
@@ -6537,7 +6880,8 @@
    "link": "https://gbu.edu.in/wp-content/uploads/2026/10/Revised-advertisement-30102026.pdf",
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "51a82b9b2f95a520",
@@ -6556,7 +6900,8 @@
    "link": "https://docs.google.com/forms/d/e/1FAIpQLSeriar95OhcMenNuoxdxxoqORs0g5eg-vTz5hws5o_fk__KgA/viewform",
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "650cf7d61c66c64e",
@@ -6575,7 +6920,8 @@
    "link": "https://gbu.edu.in/wp-content/uploads/2026/10/DBT-advertisement-Biorefinery-Advertisement-171020226.pdf",
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "888de93583c1bbcb",
@@ -6594,7 +6940,8 @@
    "link": "https://docs.google.com/forms/d/e/1FAIpQLSfNo7Nn31cvm-EJjkzZhgkYCc8Rn7enO6ZlWTVaNRjHqd363w/viewform",
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "65df8ea247239094",
@@ -6613,7 +6960,8 @@
    "link": "https://gbu.edu.in/wp-content/uploads/2026/09/DBT-advertisement-GBU-website-Dr.-Nitin-Trivedi-210926.pdf",
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "32c56571c936639b",
@@ -6632,7 +6980,8 @@
    "link": "https://docs.google.com/forms/d/e/1FAIpQLSegOY6NowrEdgqThaZ1nJNf-CTBdx5A3ocPGyL-37X_uJj2kg/viewform",
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "1f6e03bbb37492c2",
@@ -6651,7 +7000,8 @@
    "link": "https://gbu.edu.in/wp-content/uploads/2026/09/GSBTM-Advertisement-11092026.pdf",
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "b1738fba7ebea917",
@@ -6670,7 +7020,8 @@
    "link": "https://docs.google.com/forms/d/e/1FAIpQLSdsPM1HOTwh_cNLnhy7Q9VbNWxvivKGFiK4M3o-hAz0e1ep8A/viewform?usp=send_form",
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "5b71138057efb55e",
@@ -6689,7 +7040,8 @@
    "link": "https://gbu.edu.in/wp-content/uploads/2026/09/Project-Associate-1-new-advertisement_SERB-GAP-27-05092026.pdf",
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "f133dbbdad0d6400",
@@ -6708,7 +7060,8 @@
    "link": "https://docs.google.com/forms/d/e/1FAIpQLSeIwSDHsuA7NikhUnflbxyizFcAKufQpDNec-LG9NUYuxwASw/viewform",
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "8284818a336bdf68",
@@ -6727,7 +7080,8 @@
    "link": "https://gbu.edu.in/wp-content/uploads/2026/09/GSBTM-Advertisement-05092026.pdf",
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "c1f19e393c7ef711",
@@ -6746,7 +7100,8 @@
    "link": "https://docs.google.com/forms/d/e/1FAIpQLSfTgPPzHtbIJqY8pGv6vYQ-ZRTzrxHX7_v1HWGDa0HzjBnw7g/viewform",
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "c84ca392c9e9a135",
@@ -6765,7 +7120,8 @@
    "link": "https://gbu.edu.in/wp-content/uploads/2026/08/Advertisement-corrected-31082026.pdf",
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "d76ae5556fd2b86f",
@@ -6784,7 +7140,8 @@
    "link": "https://docs.google.com/forms/d/e/1FAIpQLSc2ao18zK5ndW7KzltImekMLMrQp-GlYVmYEjRdgzurL8_Rvw/viewform",
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "748cbf032d8c8ce9",
@@ -6803,7 +7160,8 @@
    "link": "https://gbu.edu.in/wp-content/uploads/2026/08/Advertisement_GSBTM_project_JRF_2_GJ140826.pdf",
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "06395e66b17d7695",
@@ -6822,7 +7180,8 @@
    "link": "https://docs.google.com/forms/d/e/1FAIpQLSd2134j5LTOOC4PU4TuS9lX_dUDx__aT6dhrIPvUxGScSqTeA/viewform",
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "4f2215c8d8042014",
@@ -6841,7 +7200,8 @@
    "link": "https://gbu.edu.in/wp-content/uploads/2026/07/JRF-BIOE3-advertisement-JRF-01-28072026.pdf",
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "a1eebeecfce60d1f",
@@ -6860,7 +7220,8 @@
    "link": "https://docs.google.com/forms/d/e/1FAIpQLSfhtkRlc6-K27c4-rpPEp2QLcQ-wcJaeGMfhqxHRzbhniWkPw/viewform",
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "6a74dcc553f1a8ff",
@@ -6879,7 +7240,8 @@
    "link": "https://gbu.edu.in/wp-content/uploads/2026/07/Advertisement_DBT_project_JRF_2026_Website-24072026.pdf",
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "45d53f1244a206d3",
@@ -6898,7 +7260,8 @@
    "link": "https://docs.google.com/forms/d/e/1FAIpQLSfce02dSIKx3MbBoQ0nKLhjCMSb94MSXCkE0-R3vkXRvzWKUQ/viewform",
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "0619f4ebd1de5141",
@@ -6917,7 +7280,8 @@
    "link": "https://gbu.edu.in/wp-content/uploads/2026/07/Advertisement_GSBTM_JRF_Hypertension_GJ-Dr.-Gaurav-Jerath-210726.pdf",
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "9ec8db6ba5cc6260",
@@ -6936,7 +7300,8 @@
    "link": "https://docs.google.com/forms/d/e/1FAIpQLSdiJj8vpnObs-sEyzZByrh24fx9qjN9dlAMD5M4-7Z0rpdqfA/viewform",
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "64674b1be1b5851d",
@@ -6955,7 +7320,8 @@
    "link": "https://gbu.edu.in/wp-content/uploads/2026/07/Advertisement_GSBTM_RA-1_Hypertension_GJ-Dr.-Gaurav-Jerath-210726.pdf",
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "38596818ae2370a1",
@@ -6974,7 +7340,8 @@
    "link": "https://docs.google.com/forms/d/e/1FAIpQLScQbMe2Y1YVTuFVJoY9UFBTEd0D0i1UN3zW-NiMili4EQxIYQ/viewform",
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "04fa1ccf7db113bd",
@@ -6993,7 +7360,8 @@
    "link": "https://gbu.edu.in/wp-content/uploads/2026/07/Advertisement_DBT-Project-Dr.-Neelam-Kungwani-210726.pdf",
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "c4e0d4e023d2c536",
@@ -7012,7 +7380,8 @@
    "link": "https://forms.gle/U91oxAmpAvGVu7xY8",
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "f311a8ab73dddbef",
@@ -7031,7 +7400,8 @@
    "link": "https://gbu.edu.in/wp-content/uploads/2026/07/Advertisement_GSBTM_NF_JRF_SRF-2026-15072026.pdf",
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "6f11291c1a5e215e",
@@ -7050,7 +7420,8 @@
    "link": "https://docs.google.com/forms/d/e/1FAIpQLSeLITaEFJYQAiW0VWD8hJzj4-VkT1slQ83ofcgA8rVBSfAm2A/viewform?edit_requested=true",
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "bb54df5406cc41d9",
@@ -7069,7 +7440,8 @@
    "link": "https://gbu.edu.in/wp-content/uploads/2026/07/ADvt-letter-head-15072026.pdf",
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "6dda431026d8e55c",
@@ -7088,7 +7460,8 @@
    "link": "https://docs.google.com/forms/d/e/1FAIpQLSf58iqhoVtmRRY0kOR_0YVNOeJyp0_pfDGVRwWfIWqa62T7kg/viewform?edit_requested=true",
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "068c4a5cd5ebca91",
@@ -7107,7 +7480,8 @@
    "link": "https://gbu.edu.in/wp-content/uploads/2026/07/Advertisement__JRF_2_GAP50-04072026.pdf",
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "a7fed381638763a1",
@@ -7126,7 +7500,8 @@
    "link": "https://docs.google.com/forms/d/e/1FAIpQLSeYl2hkXXcGy_dH3pWmvrpxiWvi3ItvvOq22zzcf2z0k8oHBw/viewform?edit_requested=true",
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "c912632f3aeb38d1",
@@ -7145,7 +7520,8 @@
    "link": "https://gbu.edu.in/wp-content/uploads/2026/07/GSBTM-advertisement-02072026.pdf",
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "189bc02279862965",
@@ -7164,7 +7540,8 @@
    "link": "https://docs.google.com/forms/d/1KAnakkDIVOaRi4oNvxmXNDwtXJva_fS6BHtDT2adhXo/viewform?edit_requested=true",
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "c0589f4e61e6aef1",
@@ -7183,7 +7560,8 @@
    "link": "https://gbu.edu.in/wp-content/uploads/2026/06/Indo-Italy-DST_Advertisement_GBU_BM-25062026.pdf",
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "fc9c4652dba28884",
@@ -7202,7 +7580,8 @@
    "link": "https://docs.google.com/forms/d/1I9SY2yq_sSMbikEY9Loo1-JWU_UyLbRyzFsPEQpDQJA/viewform?edit_requested=true",
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "926a19d03ba468d4",
@@ -7221,7 +7600,8 @@
    "link": "https://gbu.edu.in/wp-content/uploads/2026/06/Advertisement_ANRF_project_JRF-22062026.pdf",
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "fdb7f67b6dbef885",
@@ -7240,7 +7620,8 @@
    "link": "https://docs.google.com/forms/d/e/1FAIpQLSdVLlLpiVQjf2n5BEjWcNfO2xvKU_4p54Zg32Up8vsIBLlkPA/viewform",
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "ebb273a4475b9400",
@@ -7259,7 +7640,8 @@
    "link": "https://gbu.edu.in/wp-content/uploads/2026/06/Advertisement-11062026.pdf",
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "979837f08185ae2c",
@@ -7278,7 +7660,8 @@
    "link": "https://docs.google.com/forms/d/1HHkD0NcPd8ZSUr2Q3jtOGEBnMKn8VQg-Ack5ksLqktk/edit",
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "105308e6ed87d005",
@@ -7297,7 +7680,8 @@
    "link": "https://gbu.edu.in/wp-content/uploads/2026/06/Adversisement_BRNS-06062026.pdf",
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "0ece5cb73ee49bc0",
@@ -7316,7 +7700,8 @@
    "link": "https://docs.google.com/forms/d/e/1FAIpQLSfAnVR5YdKmDRoGvUGStO25fKhPShXWc6wICtQZSksDlrmX5A/viewform",
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "24dc374c37012224",
@@ -7335,7 +7720,8 @@
    "link": "https://gbu.edu.in/wp-content/uploads/2026/05/Gates-Advertisment-14052026.pdf",
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   },
   {
    "id": "f0021f36aa27175a",
@@ -7354,7 +7740,8 @@
    "link": "https://docs.google.com/forms/d/e/1FAIpQLSesVQZfDZc4L0lwWGfk_8l3m7zmT-Al46lwrev3zuTCgJE2Vw/viewform",
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "sponsored": false,
+   "last_seen": "2026-12-21"
   }
  ]
 }
