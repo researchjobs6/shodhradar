@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-21",
- "sources_ok": 26,
+ "checked": "2026-12-22",
+ "sources_ok": 29,
  "sources_total": 39,
  "sources": [
   {
@@ -8,7 +8,7 @@
    "url": "https://www.iisc.ac.in/careers/contract-project-staff/",
    "ok": true,
    "found": 10,
-   "seconds": 1.6
+   "seconds": 1.3
   },
   {
    "name": "IIT Madras (IC&SR)",
@@ -22,21 +22,21 @@
    "url": "https://erp.iitkgp.ac.in/SRICStaffRecruitment/Advertise.jsp",
    "ok": true,
    "found": 0,
-   "seconds": 1.0
+   "seconds": 1.1
   },
   {
    "name": "IIT Kanpur (DoRD)",
    "url": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "ok": true,
    "found": 60,
-   "seconds": 5.5
+   "seconds": 5.7
   },
   {
    "name": "IIT (BHU) Varanasi",
    "url": "https://iitbhu.ac.in/positions",
    "ok": true,
    "found": 60,
-   "seconds": 1.9
+   "seconds": 1.8
   },
   {
    "name": "IIT Guwahati (R&D)",
@@ -57,7 +57,7 @@
    "url": "https://rnd.iitb.ac.in/jobs",
    "ok": true,
    "found": 6,
-   "seconds": 1.5
+   "seconds": 1.4
   },
   {
    "name": "IIT Roorkee",
@@ -71,14 +71,14 @@
    "url": "https://www.iiserkol.ac.in/web/advertisements",
    "ok": true,
    "found": 3,
-   "seconds": 2.3
+   "seconds": 1.8
   },
   {
    "name": "IISER Pune",
    "url": "https://www.iiserpune.ac.in/opportunities",
-   "ok": false,
+   "ok": true,
    "found": 0,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='www.iiserpune.ac.in', port=443): Read timed out. (read timeout=30)"
+   "seconds": 2.1
   },
   {
    "name": "IISER Bhopal",
@@ -92,7 +92,7 @@
    "url": "https://iiitk.ac.in/Project-Recruitments/page",
    "ok": true,
    "found": 51,
-   "seconds": 0.9
+   "seconds": 0.5
   },
   {
    "name": "CSIR-NCL Pune",
@@ -106,21 +106,21 @@
    "url": "https://ccmb.res.in/jobs/",
    "ok": true,
    "found": 7,
-   "seconds": 42.4
+   "seconds": 19.5
   },
   {
    "name": "CSIR-CLRI Chennai",
    "url": "https://clri.org/careers.aspx",
    "ok": true,
    "found": 60,
-   "seconds": 2.4
+   "seconds": 2.2
   },
   {
    "name": "CSIR-NEIST Jorhat",
    "url": "https://www.neist.res.in/",
    "ok": true,
    "found": 1,
-   "seconds": 3.8
+   "seconds": 3.9
   },
   {
    "name": "CSIR-NPL New Delhi",
@@ -141,7 +141,7 @@
    "url": "https://icar.org.in/en/vacancies",
    "ok": true,
    "found": 0,
-   "seconds": 1.7
+   "seconds": 2.0
   },
   {
    "name": "DBT (all autonomous institutes)",
@@ -155,28 +155,28 @@
    "url": "https://www.nii.res.in/en/announcements",
    "ok": true,
    "found": 2,
-   "seconds": 1.1
+   "seconds": 1.2
   },
   {
    "name": "BRIC-NIPGR New Delhi",
    "url": "https://nipgr.ac.in/",
    "ok": true,
    "found": 0,
-   "seconds": 5.2
+   "seconds": 8.5
   },
   {
    "name": "TIGS Bengaluru",
    "url": "https://tigs.res.in/careers/",
    "ok": true,
    "found": 0,
-   "seconds": 0.4
+   "seconds": 0.6
   },
   {
    "name": "NCBS Bengaluru",
    "url": "https://www.ncbs.res.in/jobportal",
-   "ok": false,
+   "ok": true,
    "found": 0,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.ncbs.res.in', port=443): Max retries exceeded with url: /jobportal (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ncbs."
+   "seconds": 3.6
   },
   {
    "name": "JNU New Delhi (admissions)",
@@ -190,14 +190,14 @@
    "url": "https://www.jnu.ac.in/career",
    "ok": true,
    "found": 0,
-   "seconds": 2.7
+   "seconds": 2.9
   },
   {
    "name": "Tezpur University",
    "url": "https://www.tezu.ernet.in/",
    "ok": true,
    "found": 0,
-   "seconds": 3.8
+   "seconds": 2.5
   },
   {
    "name": "University of Hyderabad",
@@ -209,9 +209,9 @@
   {
    "name": "Gautam Buddha University",
    "url": "https://gbu.edu.in/project-positions/",
-   "ok": false,
-   "found": 0,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='gbu.edu.in', port=443): Max retries exceeded with url: /project-positions/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='gbu.e"
+   "ok": true,
+   "found": 60,
+   "seconds": 2.2
   },
   {
    "name": "Gauhati University",
@@ -225,7 +225,7 @@
    "url": "https://csirhrdg.res.in/",
    "ok": true,
    "found": 0,
-   "seconds": 1.2
+   "seconds": 1.5
   },
   {
    "name": "DBT Research Associateship portal",
@@ -239,7 +239,7 @@
    "url": "https://anrf.gov.in/",
    "ok": true,
    "found": 0,
-   "seconds": 1.0
+   "seconds": 1.1
   },
   {
    "name": "India Science & Technology portal (opportunities)",
@@ -253,7 +253,7 @@
    "url": "https://www.bath.ac.uk/jobs/rss/rss.aspx?cat=359",
    "ok": true,
    "found": 0,
-   "seconds": 1.2
+   "seconds": 0.8
   },
   {
    "name": "EMBL",
@@ -267,7 +267,7 @@
    "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/jobs",
    "ok": true,
    "found": 0,
-   "seconds": 0.9
+   "seconds": 0.8
   },
   {
    "name": "Max Planck Society job board",
