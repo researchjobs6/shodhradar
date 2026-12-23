@@ -1,8 +1,65 @@
 {
- "updated": "2026-12-23T07:16+05:30",
- "count": 418,
- "new_today": 1,
+ "updated": "2026-12-23T16:53+05:30",
+ "count": 424,
+ "new_today": 6,
  "jobs": [
+  {
+   "id": "074cdc75bf7c4a1f",
+   "title": "Research Associate DCCC 15.01.2027 Open",
+   "institute": "IISc Bangalore",
+   "org_type": "IISc / IISER",
+   "state": "Karnataka",
+   "city": "Bengaluru",
+   "region": "India",
+   "country": "India",
+   "category": "Research Associate",
+   "subject": "Multidisciplinary",
+   "is_update": false,
+   "walk_in": false,
+   "last_date": "2027-01-15",
+   "link": "https://www.iisc.ac.in/wp-content/uploads/2026/12/Hiring-v2.pdf",
+   "source_page": "https://www.iisc.ac.in/careers/contract-project-staff/",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "id": "7728d1109d4922d3",
+   "title": "Junior Research Fellow (JRF) in Computer Science and Engineering",
+   "institute": "IIT (BHU) Varanasi",
+   "org_type": "IIT",
+   "state": "Uttar Pradesh",
+   "city": "Varanasi",
+   "region": "India",
+   "country": "India",
+   "category": "JRF / SRF",
+   "subject": "Computer Science & AI",
+   "is_update": false,
+   "walk_in": false,
+   "last_date": "2026-12-23",
+   "link": "https://iitbhu.ac.in/contents/institute/2026/project/project_jrf_cse_quantum.pdf",
+   "source_page": "https://iitbhu.ac.in/positions",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "id": "6878875f967c500f",
+   "title": "Junior Research Assistant (JRA) in Computer Science and Engineering",
+   "institute": "IIT (BHU) Varanasi",
+   "org_type": "IIT",
+   "state": "Uttar Pradesh",
+   "city": "Varanasi",
+   "region": "India",
+   "country": "India",
+   "category": "Project Staff",
+   "subject": "Computer Science & AI",
+   "is_update": false,
+   "walk_in": false,
+   "last_date": "2026-12-23",
+   "link": "https://iitbhu.ac.in/contents/institute/2026/project/project_jra_cse_biometrics.pdf",
+   "source_page": "https://iitbhu.ac.in/positions",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
   {
    "id": "377b897f516b1984",
    "title": "ApplicationForm-SRF-AKSarkar-Dec 26.pdf",
@@ -19,6 +76,64 @@
    "last_date": null,
    "link": "https://www.jnu.ac.in/sites/default/files/career/ApplicationForm-SRF-AKSarkar-Dec%2026.pdf",
    "source_page": "https://www.jnu.ac.in/career",
+   "first_seen": "2026-12-23",
+   "sponsored": false,
+   "last_seen": "2026-12-23"
+  },
+  {
+   "id": "6015d5555722b42f",
+   "title": "Junior Research Fellow (JRF) in Computer Science and Engineering Application Form",
+   "institute": "IIT (BHU) Varanasi",
+   "org_type": "IIT",
+   "state": "Uttar Pradesh",
+   "city": "Varanasi",
+   "region": "India",
+   "country": "India",
+   "category": "JRF / SRF",
+   "subject": "Computer Science & AI",
+   "is_update": false,
+   "walk_in": false,
+   "last_date": null,
+   "link": "https://iitbhu.ac.in/sites/default/files/institute/2026/project/project_jrf_cse_quantum_form.docx",
+   "source_page": "https://iitbhu.ac.in/positions",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "id": "b38e73be107db21d",
+   "title": "Advertisement dated December 18, 2026: Advertisement for the position(s) of Project Fellow (PF) in Dept. of HRE (Last date to : January 01, 2026 by 05:00 PM)",
+   "institute": "IIT Roorkee",
+   "org_type": "IIT",
+   "state": "Uttarakhand",
+   "city": "Roorkee",
+   "region": "India",
+   "country": "India",
+   "category": "Project Staff",
+   "subject": "Engineering",
+   "is_update": false,
+   "walk_in": false,
+   "last_date": null,
+   "link": "https://iitr.ac.in/Careers/static/Project_Jobs/HRE/2026/adv23120261.pdf",
+   "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "id": "22b50378c41ed2f4",
+   "title": "Advertisement (English) ( 4.93 MB)",
+   "institute": "ICMR (all institutes)",
+   "org_type": "ICMR",
+   "state": "All India",
+   "city": "",
+   "region": "India",
+   "country": "India",
+   "category": "Project Staff",
+   "subject": "Social Sciences & Humanities",
+   "is_update": false,
+   "walk_in": false,
+   "last_date": null,
+   "link": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1798009757_advertisement_yps_tsa-hybrid_23122026.pdf",
+   "source_page": "https://www.icmr.gov.in/employment-opportunities",
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-23"
   },
@@ -1284,7 +1399,7 @@
   },
   {
    "id": "867338906502cc4b",
-   "title": "Research Associate-I EE 20.12.2026 Open",
+   "title": "Research Associate-I EE 20.12.2026 Closed",
    "institute": "IISc Bangalore",
    "org_type": "IISc / IISER",
    "state": "Karnataka",
@@ -6740,7 +6855,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "id": "faf26c3438ff9b3f",
@@ -6760,7 +6875,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "id": "4a57e040ab42b44a",
@@ -6780,7 +6895,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "id": "1851b2bb6bd72954",
@@ -6800,7 +6915,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "id": "3432c47469393374",
@@ -6820,7 +6935,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "id": "c6da05524ee9e423",
@@ -6840,7 +6955,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "id": "5b252128f054a2fd",
@@ -6860,7 +6975,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "id": "8236112fab7e982b",
@@ -6880,7 +6995,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "id": "be96e029a5ca030b",
@@ -6900,7 +7015,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "id": "284c0b3515503dbc",
@@ -6920,7 +7035,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "id": "92781dbd2246ff35",
@@ -6940,7 +7055,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "id": "e9e63e160f618acf",
@@ -6960,7 +7075,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "id": "e3f0a6057cb15ff6",
@@ -6980,7 +7095,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "id": "495f6174bd87573f",
@@ -7000,7 +7115,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "id": "dd66102cbb31cea2",
@@ -7020,7 +7135,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "id": "d6f1b50b6596f001",
@@ -7040,7 +7155,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "id": "c54d188ff10362f0",
@@ -7060,7 +7175,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "id": "0d2d863d0c26f2ff",
@@ -7080,7 +7195,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "id": "066bea508108448e",
@@ -7100,7 +7215,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "id": "e4740b61b2b3ad5b",
@@ -7120,7 +7235,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "id": "9216c7c5e4f9a79c",
@@ -7140,7 +7255,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "id": "fd68319c65c8e973",
@@ -7160,7 +7275,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "id": "815bf3f7bf0dcaea",
@@ -7180,7 +7295,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "id": "67f558627113ffad",
@@ -7200,7 +7315,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "id": "468793c602a8a4a2",
@@ -7220,7 +7335,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "id": "cb3caa42c5400013",
@@ -7240,7 +7355,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "id": "8d26a570a7d01b0d",
@@ -7260,7 +7375,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "id": "aabc8805156ebe24",
@@ -7280,7 +7395,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "id": "3115ca7534dba04d",
