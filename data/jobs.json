@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-23T16:53+05:30",
+ "updated": "2026-12-24T07:16+05:30",
  "count": 424,
- "new_today": 6,
+ "new_today": 0,
  "jobs": [
   {
    "id": "074cdc75bf7c4a1f",
@@ -20,7 +20,8 @@
    "link": "https://www.iisc.ac.in/wp-content/uploads/2026/12/Hiring-v2.pdf",
    "source_page": "https://www.iisc.ac.in/careers/contract-project-staff/",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-23"
+   "sponsored": false,
+   "last_seen": "2026-12-24"
   },
   {
    "id": "7728d1109d4922d3",
@@ -39,7 +40,8 @@
    "link": "https://iitbhu.ac.in/contents/institute/2026/project/project_jrf_cse_quantum.pdf",
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-23"
+   "sponsored": false,
+   "last_seen": "2026-12-24"
   },
   {
    "id": "6878875f967c500f",
@@ -58,7 +60,8 @@
    "link": "https://iitbhu.ac.in/contents/institute/2026/project/project_jra_cse_biometrics.pdf",
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-23"
+   "sponsored": false,
+   "last_seen": "2026-12-24"
   },
   {
    "id": "377b897f516b1984",
@@ -78,7 +81,7 @@
    "source_page": "https://www.jnu.ac.in/career",
    "first_seen": "2026-12-23",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "6015d5555722b42f",
@@ -97,7 +100,8 @@
    "link": "https://iitbhu.ac.in/sites/default/files/institute/2026/project/project_jrf_cse_quantum_form.docx",
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-23"
+   "sponsored": false,
+   "last_seen": "2026-12-24"
   },
   {
    "id": "b38e73be107db21d",
@@ -116,7 +120,8 @@
    "link": "https://iitr.ac.in/Careers/static/Project_Jobs/HRE/2026/adv23120261.pdf",
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-23"
+   "sponsored": false,
+   "last_seen": "2026-12-24"
   },
   {
    "id": "22b50378c41ed2f4",
@@ -135,7 +140,8 @@
    "link": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1798009757_advertisement_yps_tsa-hybrid_23122026.pdf",
    "source_page": "https://www.icmr.gov.in/employment-opportunities",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-23"
+   "sponsored": false,
+   "last_seen": "2026-12-24"
   },
   {
    "id": "242ad814d634d684",
@@ -155,7 +161,7 @@
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-21",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "96e11721714e10e4",
@@ -175,7 +181,7 @@
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-21",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "bdf976a91d150ce4",
@@ -195,7 +201,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-21",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "2a494ec162bc984b",
@@ -215,7 +221,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-21",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "47223f9d9d5c800b",
@@ -235,7 +241,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-21",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "b5bda6d76417659b",
@@ -255,7 +261,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-21",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "6b552b012e91d044",
@@ -275,7 +281,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-21",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "b6304383a1fe7221",
@@ -295,7 +301,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-21",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "55030c7695a83e79",
@@ -315,7 +321,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-21",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "90dcdce2cb69a682",
@@ -335,7 +341,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-21",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "525b79f6461e720e",
@@ -355,7 +361,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-21",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "1ba61e691711fc2f",
@@ -375,7 +381,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-21",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "13a532322ee50e04",
@@ -395,7 +401,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-21",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "e436153290ebaa6d",
@@ -415,7 +421,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-21",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "48b0720989e3b9aa",
@@ -435,7 +441,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-21",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "2763872e6b27ff77",
@@ -455,7 +461,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-21",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "b59d0397583ec9ed",
@@ -475,7 +481,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-21",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "f03dcbafd5460de1",
@@ -495,7 +501,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-21",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "26e0f6bbc722d6df",
@@ -515,7 +521,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-21",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "3b4ecd9e87845aa8",
@@ -535,7 +541,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-21",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "d1f1fafe00698c48",
@@ -555,7 +561,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-21",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "ccb5be1a02321ae0",
@@ -575,7 +581,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-21",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "c830ea02297c8bb6",
@@ -595,7 +601,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-21",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "12829fb74f0ac9db",
@@ -615,7 +621,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-21",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "4847c2c59e562e6d",
@@ -635,7 +641,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-21",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "c124a7851ba36a11",
@@ -655,7 +661,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-21",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "b985398a74700ad1",
@@ -675,7 +681,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-21",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "d806e28bcb31e0c0",
@@ -695,7 +701,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-21",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "90d024376e3968b7",
@@ -715,7 +721,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-21",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "e80581811c796597",
@@ -735,7 +741,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-21",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "8a9bc76804d7eb13",
@@ -755,7 +761,7 @@
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "067f310a4bc59d92",
@@ -775,7 +781,7 @@
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "3fa61d3b99e694d2",
@@ -795,7 +801,7 @@
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "9277220407748137",
@@ -815,7 +821,7 @@
    "source_page": "https://www.iiserkol.ac.in/web/advertisements",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "c231677766a7e8e8",
@@ -835,7 +841,7 @@
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "49d0b1b1e167d7d3",
@@ -855,7 +861,7 @@
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "cf8ae7998b3b1c05",
@@ -875,7 +881,7 @@
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "cdbfeb12b5e85bd1",
@@ -895,7 +901,7 @@
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "8e806137f0b0d27e",
@@ -915,7 +921,7 @@
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "511b1599fcf22e80",
@@ -935,7 +941,7 @@
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "e07a1badba167a3b",
@@ -955,7 +961,7 @@
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "e6b379673b56092c",
@@ -975,7 +981,7 @@
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "ce9f8a79783a3e50",
@@ -995,7 +1001,7 @@
    "source_page": "https://www.nii.res.in/en/announcements",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "919dc7443ae4f544",
@@ -1015,7 +1021,7 @@
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "872e13d9a8977b14",
@@ -1035,7 +1041,7 @@
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "4033b15472a1fe94",
@@ -1055,7 +1061,7 @@
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "8271a9e268515ec6",
@@ -1075,7 +1081,7 @@
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "14772c0c25c8662c",
@@ -1095,7 +1101,7 @@
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "c133b83f18c56169",
@@ -1115,7 +1121,7 @@
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "72659372e917f0f9",
@@ -1135,7 +1141,7 @@
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "4fb719f09214a206",
@@ -1155,7 +1161,7 @@
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "70e85b9f83e1b1f4",
@@ -1175,7 +1181,7 @@
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "2efdd6ae0cf618eb",
@@ -1195,7 +1201,7 @@
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "db6d497852969ac3",
@@ -1215,7 +1221,7 @@
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "6438a1c98854ac59",
@@ -1235,7 +1241,7 @@
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "d70de8f61f91fe28",
@@ -1255,7 +1261,7 @@
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "14971a6c18cd5130",
@@ -1275,7 +1281,7 @@
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "6e3ddf41715d6c26",
@@ -1295,7 +1301,7 @@
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "8429d318263c015e",
@@ -1315,7 +1321,7 @@
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "5ab3430ac6897d1d",
@@ -1335,7 +1341,7 @@
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "0594ced04fa05d3e",
@@ -1355,7 +1361,7 @@
    "source_page": "https://www.nii.res.in/en/announcements",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "f5dd1cd2fef47910",
@@ -1375,7 +1381,7 @@
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "84ff6a0b3ed47b0f",
@@ -1395,7 +1401,7 @@
    "source_page": "https://www.iiserkol.ac.in/web/advertisements",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "867338906502cc4b",
@@ -1415,7 +1421,7 @@
    "source_page": "https://www.iisc.ac.in/careers/contract-project-staff/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "790b2e1e08aaa4b7",
@@ -1435,7 +1441,7 @@
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "c691502a7724d543",
@@ -1455,7 +1461,7 @@
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "27c7163d163ce951",
@@ -1475,7 +1481,7 @@
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "438db1891a541acd",
@@ -1495,7 +1501,7 @@
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "1245367c876d1a48",
@@ -1515,7 +1521,7 @@
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "3bdefd20c5eff611",
@@ -1535,7 +1541,7 @@
    "source_page": "https://www.iisc.ac.in/careers/contract-project-staff/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "2944823c64090f01",
@@ -1555,7 +1561,7 @@
    "source_page": "https://www.iisc.ac.in/careers/contract-project-staff/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "7fbb42d715dde4b5",
@@ -1575,7 +1581,7 @@
    "source_page": "https://www.iisc.ac.in/careers/contract-project-staff/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "bce2ae8903b72fe9",
@@ -1595,7 +1601,7 @@
    "source_page": "https://www.iisc.ac.in/careers/contract-project-staff/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "87a648b68037f9d1",
@@ -1615,7 +1621,7 @@
    "source_page": "https://www.iisc.ac.in/careers/contract-project-staff/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "7b503435578fae1b",
@@ -1635,7 +1641,7 @@
    "source_page": "https://www.iisc.ac.in/careers/contract-project-staff/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "80158af4e9f8fc83",
@@ -1655,7 +1661,7 @@
    "source_page": "https://www.iisc.ac.in/careers/contract-project-staff/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "1e133fbb6568b7d5",
@@ -1675,7 +1681,7 @@
    "source_page": "https://www.iisc.ac.in/careers/contract-project-staff/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "87a28840761281d3",
@@ -1695,7 +1701,7 @@
    "source_page": "https://www.iisc.ac.in/careers/contract-project-staff/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "f80b1a5e33026c51",
@@ -1715,7 +1721,7 @@
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "9e72624485e8f56a",
@@ -1735,7 +1741,7 @@
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "bc4e03ce0da3568d",
@@ -1755,7 +1761,7 @@
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "6055a7fc08fdb06d",
@@ -1775,7 +1781,7 @@
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "a652c68012e89b63",
@@ -1795,7 +1801,7 @@
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "c5e83b0052284689",
@@ -1815,7 +1821,7 @@
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "f190851e0d554607",
@@ -1835,7 +1841,7 @@
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "78d050c34b644f51",
@@ -1855,7 +1861,7 @@
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "2327be7c6d633f53",
@@ -1875,7 +1881,7 @@
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "49b9cd8623765ea5",
@@ -1895,7 +1901,7 @@
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "9ba5e8018f74c4d3",
@@ -1915,7 +1921,7 @@
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "08481743fac86971",
@@ -1935,7 +1941,7 @@
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "6e1e4532c076d02c",
@@ -1955,7 +1961,7 @@
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "1bff14c295396f35",
@@ -1975,7 +1981,7 @@
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "89db3a088c0d3889",
@@ -1995,7 +2001,7 @@
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "fc9f143dbb4bcce9",
@@ -2015,7 +2021,7 @@
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "32ea8b1ba7864a69",
@@ -2035,7 +2041,7 @@
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "65ce87f1af79f50f",
@@ -2055,7 +2061,7 @@
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "024433e0ed25d449",
@@ -2075,7 +2081,7 @@
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "b383a3c50bd32770",
@@ -2095,7 +2101,7 @@
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "e8d3c98fe0dff96a",
@@ -2115,7 +2121,7 @@
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "20517a8496326c87",
@@ -2135,7 +2141,7 @@
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "c644776fb702c6b3",
@@ -2155,7 +2161,7 @@
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "b38b3f004cd60e97",
@@ -2175,7 +2181,7 @@
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "2d6fcb5c64475515",
@@ -2195,7 +2201,7 @@
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "948af35c827fea35",
@@ -2215,7 +2221,7 @@
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "e57fa886594c4f76",
@@ -2235,7 +2241,7 @@
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "5503483fec179484",
@@ -2255,7 +2261,7 @@
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "e16e1807f91040db",
@@ -2275,7 +2281,7 @@
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "62d66461da997932",
@@ -2295,7 +2301,7 @@
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "436728e5f8dedff5",
@@ -2315,7 +2321,7 @@
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "482650b4a89a3e4f",
@@ -2335,7 +2341,7 @@
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "3a2021ea5b6e0bb4",
@@ -2355,7 +2361,7 @@
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "c8a0b7e46e7c7210",
@@ -2375,7 +2381,7 @@
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "ff8871f4b156fb13",
@@ -2395,7 +2401,7 @@
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "5b8d3c75cc0a10de",
@@ -2415,7 +2421,7 @@
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "abdeaec742a967c8",
@@ -2435,7 +2441,7 @@
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "4b075b5f3215a4cd",
@@ -2455,7 +2461,7 @@
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "1aa1ed60ffdf621d",
@@ -2475,7 +2481,7 @@
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "c8445b7ed88beae4",
@@ -2495,7 +2501,7 @@
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "d5658dbf7bd1d13e",
@@ -2515,7 +2521,7 @@
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "c14edfb5588658f1",
@@ -2535,7 +2541,7 @@
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "687de1f80c30da53",
@@ -2555,7 +2561,7 @@
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "5e349ad1633f1ff7",
@@ -2575,7 +2581,7 @@
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "3eb9f81be948b1fd",
@@ -2595,7 +2601,7 @@
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "e905877de9c57d3a",
@@ -2615,7 +2621,7 @@
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "20f82f1264be2da3",
@@ -2635,7 +2641,7 @@
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "7b7b3d17d865c52d",
@@ -2655,7 +2661,7 @@
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "fd331301b3e95369",
@@ -2675,7 +2681,7 @@
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "2cb511b23c7011c0",
@@ -2695,7 +2701,7 @@
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "4ead855ef5bb7363",
@@ -2715,7 +2721,7 @@
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "1fa01623fe443d6d",
@@ -2735,7 +2741,7 @@
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "ff3df4cbe8690d72",
@@ -2755,7 +2761,7 @@
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "a1aa2580ac118df7",
@@ -2775,7 +2781,7 @@
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "f61bfc1fdb873eb6",
@@ -2795,7 +2801,7 @@
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "8f90b66d4154c974",
@@ -2815,7 +2821,7 @@
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "3f7908e7e4fc86f1",
@@ -2835,7 +2841,7 @@
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "773d3a24c0ab66e4",
@@ -2855,7 +2861,7 @@
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "853b4d29e52c2902",
@@ -2875,7 +2881,7 @@
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "a4cc0592368c6765",
@@ -2895,7 +2901,7 @@
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "2ad2a762ddfa5f41",
@@ -2915,7 +2921,7 @@
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "9ac22801f41232df",
@@ -2935,7 +2941,7 @@
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "905236ae3588f71a",
@@ -2955,7 +2961,7 @@
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "de292bd4fb1c777f",
@@ -2975,7 +2981,7 @@
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "f5ef0de1f0ab7cb6",
@@ -2995,7 +3001,7 @@
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "fed242d976da0a24",
@@ -3015,7 +3021,7 @@
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "23d393b586d8d905",
@@ -3035,7 +3041,7 @@
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "c6b3eede535dca29",
@@ -3055,7 +3061,7 @@
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "7adb784f4ffb6278",
@@ -3075,7 +3081,7 @@
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "8024555e2421ff98",
@@ -3095,7 +3101,7 @@
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "f7dafddfbd146b1a",
@@ -3115,7 +3121,7 @@
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "bfe7db4fae124d23",
@@ -3135,7 +3141,7 @@
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "972df940d23c6788",
@@ -3155,7 +3161,7 @@
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "f3ac58538b59978b",
@@ -3175,7 +3181,7 @@
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "46cba396a27c0f2e",
@@ -3195,7 +3201,7 @@
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "ab3da90d4f977f40",
@@ -3215,7 +3221,7 @@
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "db399f8bbbbd8654",
@@ -3235,7 +3241,7 @@
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "0e5c460ddf43708c",
@@ -3255,7 +3261,7 @@
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "7cc86d1e56a42ef3",
@@ -3275,7 +3281,7 @@
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "e56cef35de3bdd05",
@@ -3295,7 +3301,7 @@
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "29a9678533ee84da",
@@ -3315,7 +3321,7 @@
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "482974be3f902190",
@@ -3335,7 +3341,7 @@
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "7356f2f6df7e625c",
@@ -3355,7 +3361,7 @@
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "4d6bae352f82e592",
@@ -3375,7 +3381,7 @@
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "eb7a630a3b9a392c",
@@ -3395,7 +3401,7 @@
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "05c35058860e2def",
@@ -3415,7 +3421,7 @@
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "b18ba9196e50beda",
@@ -3435,7 +3441,7 @@
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "1a4d2ac926d88407",
@@ -3455,7 +3461,7 @@
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "891d8dc3962456ba",
@@ -3475,7 +3481,7 @@
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "da5d365aaf8ebf6e",
@@ -3495,7 +3501,7 @@
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "67d7bdcfbbe07c54",
@@ -3515,7 +3521,7 @@
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "d8002f3575ff978a",
@@ -3535,7 +3541,7 @@
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "337548063c0638c2",
@@ -3555,7 +3561,7 @@
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "fe3951b7f91ba23a",
@@ -3575,7 +3581,7 @@
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "050a387f51ee59ed",
@@ -3595,7 +3601,7 @@
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "b31a9fa19dbbbadb",
@@ -3615,7 +3621,7 @@
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "6b51b3f01a9ba0c9",
@@ -3635,7 +3641,7 @@
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "f1192406a1958388",
@@ -3655,7 +3661,7 @@
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "c4a8ebe0eb961f4c",
@@ -3675,7 +3681,7 @@
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "bb7e48651785628a",
@@ -3695,7 +3701,7 @@
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "c81f1419b1a1b1c0",
@@ -3715,7 +3721,7 @@
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "b69769515842d70b",
@@ -3735,7 +3741,7 @@
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "1c1c272cae82d002",
@@ -3755,7 +3761,7 @@
    "source_page": "https://iitbhu.ac.in/positions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "da06893b377931de",
@@ -3855,7 +3861,7 @@
    "source_page": "https://rnd.iitb.ac.in/jobs",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "4b9f011aba3794ce",
@@ -3875,7 +3881,7 @@
    "source_page": "https://rnd.iitb.ac.in/jobs",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "57defb6bd73670e9",
@@ -3895,7 +3901,7 @@
    "source_page": "https://rnd.iitb.ac.in/jobs",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "5a2ae3694a30a4fe",
@@ -3915,7 +3921,7 @@
    "source_page": "https://rnd.iitb.ac.in/jobs",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "5200e5fc4b964ac1",
@@ -3935,7 +3941,7 @@
    "source_page": "https://rnd.iitb.ac.in/jobs",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "828817ebf8ba68ea",
@@ -3955,7 +3961,7 @@
    "source_page": "https://rnd.iitb.ac.in/jobs",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "062db2271118bfca",
@@ -3975,7 +3981,7 @@
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "f92a020148602747",
@@ -3995,7 +4001,7 @@
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "074e4ae4c015c573",
@@ -4015,7 +4021,7 @@
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "1523e3384e97abc9",
@@ -4035,7 +4041,7 @@
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "b65abdce872cf2c1",
@@ -4055,7 +4061,7 @@
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "8f739ed29e261826",
@@ -4075,7 +4081,7 @@
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "c6dd295121ab734a",
@@ -4095,7 +4101,7 @@
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "87ec20acebd406ec",
@@ -4115,7 +4121,7 @@
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "72a4bc27020774d0",
@@ -4135,7 +4141,7 @@
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "e2c0e2588b62849a",
@@ -4155,7 +4161,7 @@
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "42097adf9ba52f69",
@@ -4175,7 +4181,7 @@
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "bf0c83af6631c7f6",
@@ -4195,7 +4201,7 @@
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "b07adb7fff1fd517",
@@ -4215,7 +4221,7 @@
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "6ceefebb5e4adb1f",
@@ -4235,7 +4241,7 @@
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "8fa5772f73760b34",
@@ -4255,7 +4261,7 @@
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "90c3a4c46e4e9cc5",
@@ -4275,7 +4281,7 @@
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "bb52a309eb0ee666",
@@ -4295,7 +4301,7 @@
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "24b8f6973d793984",
@@ -4315,7 +4321,7 @@
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "c431eac9840d55c7",
@@ -4335,7 +4341,7 @@
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "1bd490730bcdd759",
@@ -4355,7 +4361,7 @@
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "dcf8af6ce170b6b4",
@@ -4375,7 +4381,7 @@
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "1154d358217618ed",
@@ -4395,7 +4401,7 @@
    "source_page": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "cf7ada7876bc459f",
@@ -4415,7 +4421,7 @@
    "source_page": "https://www.iiserkol.ac.in/web/advertisements",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "76014f7b4a2b74f0",
@@ -4435,7 +4441,7 @@
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "3786f009bac39973",
@@ -4455,7 +4461,7 @@
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "3a4d246d618da20d",
@@ -4475,7 +4481,7 @@
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "14d7240670e07f3e",
@@ -4495,7 +4501,7 @@
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "54eb67f7668c05ee",
@@ -4515,7 +4521,7 @@
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "16bd2796caa1e113",
@@ -4535,7 +4541,7 @@
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "000a9514771de424",
@@ -4555,7 +4561,7 @@
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "12e6aa0ad8d73967",
@@ -4575,7 +4581,7 @@
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "a872de8bb81d9d62",
@@ -4595,7 +4601,7 @@
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "6813211953e87612",
@@ -4615,7 +4621,7 @@
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "1e0f2a025eebafd3",
@@ -4635,7 +4641,7 @@
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "f9489776d9d77cf4",
@@ -4655,7 +4661,7 @@
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "779be86cb087fccb",
@@ -4675,7 +4681,7 @@
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "41fb4c6a250658f7",
@@ -4695,7 +4701,7 @@
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "630c5679aeaee0bb",
@@ -4715,7 +4721,7 @@
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "59d54b16a6a7c233",
@@ -4735,7 +4741,7 @@
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "af91a9cd61fd49b2",
@@ -4755,7 +4761,7 @@
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "bb0f20c26661501e",
@@ -4775,7 +4781,7 @@
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "23e3d2f2306a0157",
@@ -4795,7 +4801,7 @@
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "15a3098fe54038d4",
@@ -4815,7 +4821,7 @@
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "01bda1197c8dd2e0",
@@ -4835,7 +4841,7 @@
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "baefa26546e8d78d",
@@ -4855,7 +4861,7 @@
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "daefe1aff069bbda",
@@ -4875,7 +4881,7 @@
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "6ca07db29dec2ad6",
@@ -4895,7 +4901,7 @@
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "140e62c0cbf4d15f",
@@ -4915,7 +4921,7 @@
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "c9fe9c6a58ecc443",
@@ -4935,7 +4941,7 @@
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "29b5003ddf042c57",
@@ -4955,7 +4961,7 @@
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "7155b9775502c8f4",
@@ -4975,7 +4981,7 @@
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "788982a0fd112b23",
@@ -4995,7 +5001,7 @@
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "f974688f1e921ca1",
@@ -5015,7 +5021,7 @@
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "00b14664d4bb1817",
@@ -5035,7 +5041,7 @@
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "c965d4c303e64a68",
@@ -5055,7 +5061,7 @@
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "7b83f9b4523e9036",
@@ -5075,7 +5081,7 @@
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "96125ad6a7e94909",
@@ -5095,7 +5101,7 @@
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "447f4ebf46796f24",
@@ -5115,7 +5121,7 @@
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "f5dc55c4cd076716",
@@ -5135,7 +5141,7 @@
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "f33dcdd15aecc815",
@@ -5155,7 +5161,7 @@
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "3e333c975a105033",
@@ -5175,7 +5181,7 @@
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "61ca3c579a06f022",
@@ -5195,7 +5201,7 @@
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "5f2d44969142105d",
@@ -5215,7 +5221,7 @@
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "545806b4f7cf020c",
@@ -5235,7 +5241,7 @@
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "28c904962ac93622",
@@ -5255,7 +5261,7 @@
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "2139bc47d9376d19",
@@ -5275,7 +5281,7 @@
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "8275b74c33e96b92",
@@ -5295,7 +5301,7 @@
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "449c99dae35c0280",
@@ -5315,7 +5321,7 @@
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "7516151d638318d5",
@@ -5335,7 +5341,7 @@
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "3405b1d3d1aacea2",
@@ -5355,7 +5361,7 @@
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "9e092413dce56d07",
@@ -5375,7 +5381,7 @@
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "787a809621247de2",
@@ -5395,7 +5401,7 @@
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "6d02b6552f56320c",
@@ -5415,7 +5421,7 @@
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "9d83bf065c54c2dc",
@@ -5435,7 +5441,7 @@
    "source_page": "https://iiitk.ac.in/Project-Recruitments/page",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "542944e7af8cd092",
@@ -5455,7 +5461,7 @@
    "source_page": "https://ccmb.res.in/jobs/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "599d8e7590d51212",
@@ -5475,7 +5481,7 @@
    "source_page": "https://ccmb.res.in/jobs/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "7c3156daadee3745",
@@ -5495,7 +5501,7 @@
    "source_page": "https://ccmb.res.in/jobs/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "5ba2ac8cb1c30ed5",
@@ -5515,7 +5521,7 @@
    "source_page": "https://ccmb.res.in/jobs/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "85cc1a5c789bc46e",
@@ -5535,7 +5541,7 @@
    "source_page": "https://ccmb.res.in/jobs/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "827ec1ccf855492f",
@@ -5555,7 +5561,7 @@
    "source_page": "https://ccmb.res.in/jobs/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "594d99833000f6d2",
@@ -5575,7 +5581,7 @@
    "source_page": "https://ccmb.res.in/jobs/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "ccba38021f7d29b1",
@@ -5595,7 +5601,7 @@
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "bb5ce2b19202a04f",
@@ -5615,7 +5621,7 @@
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "3ca22527be48cb3d",
@@ -5635,7 +5641,7 @@
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "6d26d54a8c1ef57c",
@@ -5655,7 +5661,7 @@
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "53827967faba897b",
@@ -5675,7 +5681,7 @@
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "be34e9b1b3e44669",
@@ -5695,7 +5701,7 @@
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "55587026ed59bc6d",
@@ -5715,7 +5721,7 @@
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "87dcaf07d81d2d56",
@@ -5735,7 +5741,7 @@
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "32bd8d9f2a95eeee",
@@ -5755,7 +5761,7 @@
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "4f0e4fb0655975f0",
@@ -5775,7 +5781,7 @@
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "dcc366429430c018",
@@ -5795,7 +5801,7 @@
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "fb9d206e079df326",
@@ -5815,7 +5821,7 @@
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "fd88961373343be7",
@@ -5835,7 +5841,7 @@
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "58030e35151a4e4e",
@@ -5855,7 +5861,7 @@
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "8d39560a24d929d3",
@@ -5875,7 +5881,7 @@
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "457187a3c77c1b2d",
@@ -5895,7 +5901,7 @@
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "58100538b4d5b783",
@@ -5915,7 +5921,7 @@
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "959092845ee638d9",
@@ -5935,7 +5941,7 @@
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "bcba0d5951f2f4ed",
@@ -5955,7 +5961,7 @@
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "5dc123e686713437",
@@ -5975,7 +5981,7 @@
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "1c8f0f091e8ead08",
@@ -5995,7 +6001,7 @@
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "f03bb99299137fc6",
@@ -6015,7 +6021,7 @@
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "fb4db348310cc841",
@@ -6035,7 +6041,7 @@
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "332c17cc1f1b2a90",
@@ -6055,7 +6061,7 @@
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "3ee6f3f2a2490d9d",
@@ -6075,7 +6081,7 @@
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "7f149d946e403500",
@@ -6095,7 +6101,7 @@
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "db3047c83190c6dd",
@@ -6115,7 +6121,7 @@
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "30ce254f0adc0326",
@@ -6135,7 +6141,7 @@
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "36a2756226d0d687",
@@ -6155,7 +6161,7 @@
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "aaf874c61c03dcd4",
@@ -6175,7 +6181,7 @@
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "7f915755dc1c8728",
@@ -6195,7 +6201,7 @@
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "94c018fd9285e32a",
@@ -6215,7 +6221,7 @@
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "0318b3da32edefb1",
@@ -6235,7 +6241,7 @@
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "0f8bd6a7b5445eb4",
@@ -6255,7 +6261,7 @@
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "100b96c866017df7",
@@ -6275,7 +6281,7 @@
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "aec4d6f6f4adf582",
@@ -6295,7 +6301,7 @@
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "890c54f72cacf4e7",
@@ -6315,7 +6321,7 @@
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "257a7c1a88f6f261",
@@ -6335,7 +6341,7 @@
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "1d298d984e24e1d5",
@@ -6355,7 +6361,7 @@
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "68bdc467ce97800e",
@@ -6375,7 +6381,7 @@
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "023700dec7c97dc8",
@@ -6395,7 +6401,7 @@
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "cbd318628df83585",
@@ -6415,7 +6421,7 @@
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "4e126ac9efd00608",
@@ -6435,7 +6441,7 @@
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "7f7c42af5950c084",
@@ -6455,7 +6461,7 @@
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "8f073e08527302f9",
@@ -6475,7 +6481,7 @@
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "756f10ba2789007a",
@@ -6495,7 +6501,7 @@
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "47a8d8164756a9ce",
@@ -6515,7 +6521,7 @@
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "40b054e540e82120",
@@ -6535,7 +6541,7 @@
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "034bc41dc6f2df53",
@@ -6555,7 +6561,7 @@
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "77d296abd09f873b",
@@ -6575,7 +6581,7 @@
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "97c29c088736decf",
@@ -6595,7 +6601,7 @@
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "3f5c503ae9e55abd",
@@ -6615,7 +6621,7 @@
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "1ba0a8f587151948",
@@ -6635,7 +6641,7 @@
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "f16e9b9f84814ea1",
@@ -6655,7 +6661,7 @@
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "dcbe15cafc995dca",
@@ -6675,7 +6681,7 @@
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "75f319d26fd447bf",
@@ -6695,7 +6701,7 @@
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "09fe909509ef24a5",
@@ -6715,7 +6721,7 @@
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "0f8274942540b414",
@@ -6735,7 +6741,7 @@
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "80697e3b1bea3d81",
@@ -6755,7 +6761,7 @@
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "dcc024086cfdf071",
@@ -6775,7 +6781,7 @@
    "source_page": "https://clri.org/careers.aspx",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "4b66e0820d21a64b",
@@ -6795,7 +6801,7 @@
    "source_page": "https://www.neist.res.in/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "fa8f8384f23186df",
@@ -6835,7 +6841,7 @@
    "source_page": "https://www.icmr.gov.in/employment-opportunities",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "e122d1834e8e2ea3",
@@ -7415,7 +7421,7 @@
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "f470d03728fe9336",
@@ -7435,7 +7441,7 @@
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "5bfe6873503a5318",
@@ -7455,7 +7461,7 @@
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "3e0d4d87c167d814",
@@ -7475,7 +7481,7 @@
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "8c302bfa59812196",
@@ -7495,7 +7501,7 @@
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "b1a68e8baebc4349",
@@ -7515,7 +7521,7 @@
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "e87cf809a3a52311",
@@ -7535,7 +7541,7 @@
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "67199f9333d07c0c",
@@ -7555,7 +7561,7 @@
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "5b6c4ddc69368d14",
@@ -7575,7 +7581,7 @@
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "b46ce07e8770f1a4",
@@ -7595,7 +7601,7 @@
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "81db53481baceab2",
@@ -7615,7 +7621,7 @@
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "51a82b9b2f95a520",
@@ -7635,7 +7641,7 @@
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "650cf7d61c66c64e",
@@ -7655,7 +7661,7 @@
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "888de93583c1bbcb",
@@ -7675,7 +7681,7 @@
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "65df8ea247239094",
@@ -7695,7 +7701,7 @@
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "32c56571c936639b",
@@ -7715,7 +7721,7 @@
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "1f6e03bbb37492c2",
@@ -7735,7 +7741,7 @@
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "b1738fba7ebea917",
@@ -7755,7 +7761,7 @@
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "5b71138057efb55e",
@@ -7775,7 +7781,7 @@
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "f133dbbdad0d6400",
@@ -7795,7 +7801,7 @@
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "8284818a336bdf68",
@@ -7815,7 +7821,7 @@
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "c1f19e393c7ef711",
@@ -7835,7 +7841,7 @@
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "c84ca392c9e9a135",
@@ -7855,7 +7861,7 @@
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "d76ae5556fd2b86f",
@@ -7875,7 +7881,7 @@
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "748cbf032d8c8ce9",
@@ -7895,7 +7901,7 @@
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "06395e66b17d7695",
@@ -7915,7 +7921,7 @@
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "4f2215c8d8042014",
@@ -7935,7 +7941,7 @@
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "a1eebeecfce60d1f",
@@ -7955,7 +7961,7 @@
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "6a74dcc553f1a8ff",
@@ -7975,7 +7981,7 @@
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "45d53f1244a206d3",
@@ -7995,7 +8001,7 @@
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "0619f4ebd1de5141",
@@ -8015,7 +8021,7 @@
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "9ec8db6ba5cc6260",
@@ -8035,7 +8041,7 @@
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "64674b1be1b5851d",
@@ -8055,7 +8061,7 @@
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "38596818ae2370a1",
@@ -8075,7 +8081,7 @@
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "04fa1ccf7db113bd",
@@ -8095,7 +8101,7 @@
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "c4e0d4e023d2c536",
@@ -8115,7 +8121,7 @@
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "f311a8ab73dddbef",
@@ -8135,7 +8141,7 @@
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "6f11291c1a5e215e",
@@ -8155,7 +8161,7 @@
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "bb54df5406cc41d9",
@@ -8175,7 +8181,7 @@
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "6dda431026d8e55c",
@@ -8195,7 +8201,7 @@
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "068c4a5cd5ebca91",
@@ -8215,7 +8221,7 @@
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "a7fed381638763a1",
@@ -8235,7 +8241,7 @@
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "c912632f3aeb38d1",
@@ -8255,7 +8261,7 @@
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "189bc02279862965",
@@ -8275,7 +8281,7 @@
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "c0589f4e61e6aef1",
@@ -8295,7 +8301,7 @@
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "fc9c4652dba28884",
@@ -8315,7 +8321,7 @@
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "926a19d03ba468d4",
@@ -8335,7 +8341,7 @@
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "fdb7f67b6dbef885",
@@ -8355,7 +8361,7 @@
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "ebb273a4475b9400",
@@ -8375,7 +8381,7 @@
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "979837f08185ae2c",
@@ -8395,7 +8401,7 @@
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "105308e6ed87d005",
@@ -8415,7 +8421,7 @@
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "0ece5cb73ee49bc0",
@@ -8435,7 +8441,7 @@
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "24dc374c37012224",
@@ -8455,7 +8461,7 @@
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "f0021f36aa27175a",
@@ -8475,7 +8481,7 @@
    "source_page": "https://gbu.edu.in/project-positions/",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   }
  ]
 }
