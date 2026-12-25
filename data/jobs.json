@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-25T07:14+05:30",
+ "updated": "2026-12-25T16:53+05:30",
  "count": 433,
- "new_today": 3,
+ "new_today": 0,
  "jobs": [
   {
    "id": "5f633a09f3aefecd",
@@ -20,6 +20,7 @@
    "link": "https://www.iitk.ac.in/dord/project/phy-pa-24-12-26.html",
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-25",
+   "sponsored": false,
    "last_seen": "2026-12-25"
   },
   {
@@ -39,6 +40,7 @@
    "link": "https://www.iitk.ac.in/dord/project/doms-pa-Ib-24-12-26.html",
    "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "first_seen": "2026-12-25",
+   "sponsored": false,
    "last_seen": "2026-12-25"
   },
   {
@@ -58,6 +60,7 @@
    "link": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1798115618_docscanner24dec20264-20pm.pdf",
    "source_page": "https://www.icmr.gov.in/employment-opportunities",
    "first_seen": "2026-12-25",
+   "sponsored": false,
    "last_seen": "2026-12-25"
   },
   {
