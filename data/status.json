@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-24",
+ "checked": "2026-12-25",
  "sources_ok": 30,
  "sources_total": 39,
  "sources": [
@@ -8,7 +8,7 @@
    "url": "https://www.iisc.ac.in/careers/contract-project-staff/",
    "ok": true,
    "found": 11,
-   "seconds": 1.5
+   "seconds": 1.2
   },
   {
    "name": "IIT Madras (IC&SR)",
@@ -22,7 +22,7 @@
    "url": "https://erp.iitkgp.ac.in/SRICStaffRecruitment/Advertise.jsp",
    "ok": true,
    "found": 0,
-   "seconds": 1.1
+   "seconds": 1.2
   },
   {
    "name": "IIT Kanpur (DoRD)",
@@ -36,14 +36,14 @@
    "url": "https://iitbhu.ac.in/positions",
    "ok": true,
    "found": 60,
-   "seconds": 1.7
+   "seconds": 1.6
   },
   {
    "name": "IIT Guwahati (R&D)",
    "url": "https://iitg.ac.in/rndproj/recruitment/",
    "ok": true,
    "found": 0,
-   "seconds": 1.4
+   "seconds": 1.5
   },
   {
    "name": "IIT Delhi (IRD)",
@@ -57,7 +57,7 @@
    "url": "https://rnd.iitb.ac.in/jobs",
    "ok": true,
    "found": 6,
-   "seconds": 1.5
+   "seconds": 1.3
   },
   {
    "name": "IIT Roorkee",
@@ -71,14 +71,14 @@
    "url": "https://www.iiserkol.ac.in/web/advertisements",
    "ok": true,
    "found": 4,
-   "seconds": 3.6
+   "seconds": 2.3
   },
   {
    "name": "IISER Pune",
    "url": "https://www.iiserpune.ac.in/opportunities",
    "ok": true,
    "found": 0,
-   "seconds": 1.9
+   "seconds": 2.3
   },
   {
    "name": "IISER Bhopal",
@@ -92,35 +92,35 @@
    "url": "https://iiitk.ac.in/Project-Recruitments/page",
    "ok": true,
    "found": 51,
-   "seconds": 0.4
+   "seconds": 0.2
   },
   {
    "name": "CSIR-NCL Pune",
    "url": "https://jobs.ncl.res.in/",
    "ok": true,
    "found": 0,
-   "seconds": 1.2
+   "seconds": 1.3
   },
   {
    "name": "CSIR-CCMB Hyderabad",
    "url": "https://ccmb.res.in/jobs/",
    "ok": true,
    "found": 7,
-   "seconds": 34.8
+   "seconds": 21.9
   },
   {
    "name": "CSIR-CLRI Chennai",
    "url": "https://clri.org/careers.aspx",
    "ok": true,
    "found": 60,
-   "seconds": 2.9
+   "seconds": 2.8
   },
   {
    "name": "CSIR-NEIST Jorhat",
    "url": "https://www.neist.res.in/",
    "ok": true,
    "found": 1,
-   "seconds": 4.1
+   "seconds": 1.7
   },
   {
    "name": "CSIR-NPL New Delhi",
@@ -133,15 +133,15 @@
    "name": "ICMR (all institutes)",
    "url": "https://www.icmr.gov.in/employment-opportunities",
    "ok": true,
-   "found": 5,
-   "seconds": 2.0
+   "found": 6,
+   "seconds": 1.9
   },
   {
    "name": "ICAR Headquarters",
    "url": "https://icar.org.in/en/vacancies",
    "ok": true,
    "found": 0,
-   "seconds": 3.3
+   "seconds": 1.5
   },
   {
    "name": "DBT (all autonomous institutes)",
@@ -155,35 +155,35 @@
    "url": "https://www.nii.res.in/en/announcements",
    "ok": true,
    "found": 2,
-   "seconds": 1.2
+   "seconds": 1.0
   },
   {
    "name": "BRIC-NIPGR New Delhi",
    "url": "https://nipgr.ac.in/",
    "ok": true,
    "found": 0,
-   "seconds": 7.2
+   "seconds": 2.7
   },
   {
    "name": "TIGS Bengaluru",
    "url": "https://tigs.res.in/careers/",
    "ok": true,
    "found": 0,
-   "seconds": 0.3
+   "seconds": 0.6
   },
   {
    "name": "NCBS Bengaluru",
    "url": "https://www.ncbs.res.in/jobportal",
    "ok": true,
    "found": 0,
-   "seconds": 0.8
+   "seconds": 0.7
   },
   {
    "name": "JNU New Delhi (admissions)",
    "url": "https://www.jnu.ac.in/admissions",
    "ok": true,
    "found": 28,
-   "seconds": 2.1
+   "seconds": 1.9
   },
   {
    "name": "JNU New Delhi (careers)",
@@ -197,7 +197,7 @@
    "url": "https://www.tezu.ernet.in/",
    "ok": true,
    "found": 0,
-   "seconds": 5.0
+   "seconds": 3.0
   },
   {
    "name": "University of Hyderabad",
@@ -218,14 +218,14 @@
    "url": "https://gauhati.ac.in/",
    "ok": true,
    "found": 0,
-   "seconds": 0.6
+   "seconds": 0.1
   },
   {
    "name": "CSIR-HRDG (fellowships & RA)",
    "url": "https://csirhrdg.res.in/",
    "ok": true,
    "found": 0,
-   "seconds": 1.3
+   "seconds": 1.4
   },
   {
    "name": "DBT Research Associateship portal",
@@ -253,7 +253,7 @@
    "url": "https://www.bath.ac.uk/jobs/rss/rss.aspx?cat=359",
    "ok": true,
    "found": 0,
-   "seconds": 0.9
+   "seconds": 0.7
   },
   {
    "name": "EMBL",
@@ -267,7 +267,7 @@
    "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/jobs",
    "ok": true,
    "found": 0,
-   "seconds": 0.8
+   "seconds": 0.5
   },
   {
    "name": "Max Planck Society job board",
