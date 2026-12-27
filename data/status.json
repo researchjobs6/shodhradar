@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-26",
- "sources_ok": 29,
+ "checked": "2026-12-27",
+ "sources_ok": 31,
  "sources_total": 39,
  "sources": [
   {
@@ -29,7 +29,7 @@
    "url": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "ok": true,
    "found": 60,
-   "seconds": 5.7
+   "seconds": 3.8
   },
   {
    "name": "IIT (BHU) Varanasi",
@@ -43,7 +43,7 @@
    "url": "https://iitg.ac.in/rndproj/recruitment/",
    "ok": true,
    "found": 0,
-   "seconds": 1.4
+   "seconds": 1.5
   },
   {
    "name": "IIT Delhi (IRD)",
@@ -57,28 +57,28 @@
    "url": "https://rnd.iitb.ac.in/jobs",
    "ok": true,
    "found": 6,
-   "seconds": 1.5
+   "seconds": 1.3
   },
   {
    "name": "IIT Roorkee",
    "url": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "ok": true,
    "found": 43,
-   "seconds": 1.3
+   "seconds": 1.4
   },
   {
    "name": "IISER Kolkata",
    "url": "https://www.iiserkol.ac.in/web/advertisements",
    "ok": true,
    "found": 4,
-   "seconds": 4.7
+   "seconds": 4.2
   },
   {
    "name": "IISER Pune",
    "url": "https://www.iiserpune.ac.in/opportunities",
    "ok": true,
    "found": 0,
-   "seconds": 1.7
+   "seconds": 1.9
   },
   {
    "name": "IISER Bhopal",
@@ -92,35 +92,35 @@
    "url": "https://iiitk.ac.in/Project-Recruitments/page",
    "ok": true,
    "found": 51,
-   "seconds": 0.2
+   "seconds": 0.4
   },
   {
    "name": "CSIR-NCL Pune",
    "url": "https://jobs.ncl.res.in/",
    "ok": true,
    "found": 0,
-   "seconds": 1.3
+   "seconds": 1.6
   },
   {
    "name": "CSIR-CCMB Hyderabad",
    "url": "https://ccmb.res.in/jobs/",
    "ok": true,
    "found": 7,
-   "seconds": 97.7
+   "seconds": 34.6
   },
   {
    "name": "CSIR-CLRI Chennai",
    "url": "https://clri.org/careers.aspx",
    "ok": true,
    "found": 60,
-   "seconds": 2.8
+   "seconds": 2.6
   },
   {
    "name": "CSIR-NEIST Jorhat",
    "url": "https://www.neist.res.in/",
-   "ok": false,
-   "found": 0,
-   "error": "ConnectionError: HTTPSConnectionPool(host='www.neist.res.in', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.neist.res.in'"
+   "ok": true,
+   "found": 1,
+   "seconds": 3.3
   },
   {
    "name": "CSIR-NPL New Delhi",
@@ -141,7 +141,7 @@
    "url": "https://icar.org.in/en/vacancies",
    "ok": true,
    "found": 0,
-   "seconds": 3.1
+   "seconds": 2.0
   },
   {
    "name": "DBT (all autonomous institutes)",
@@ -162,42 +162,42 @@
    "url": "https://nipgr.ac.in/",
    "ok": true,
    "found": 0,
-   "seconds": 9.2
+   "seconds": 6.5
   },
   {
    "name": "TIGS Bengaluru",
    "url": "https://tigs.res.in/careers/",
    "ok": true,
    "found": 0,
-   "seconds": 0.5
+   "seconds": 0.4
   },
   {
    "name": "NCBS Bengaluru",
    "url": "https://www.ncbs.res.in/jobportal",
    "ok": true,
    "found": 0,
-   "seconds": 0.7
+   "seconds": 0.9
   },
   {
    "name": "JNU New Delhi (admissions)",
    "url": "https://www.jnu.ac.in/admissions",
    "ok": true,
    "found": 28,
-   "seconds": 2.0
+   "seconds": 2.2
   },
   {
    "name": "JNU New Delhi (careers)",
    "url": "https://www.jnu.ac.in/career",
    "ok": true,
    "found": 1,
-   "seconds": 2.3
+   "seconds": 2.5
   },
   {
    "name": "Tezpur University",
    "url": "https://www.tezu.ernet.in/",
    "ok": true,
    "found": 0,
-   "seconds": 4.6
+   "seconds": 4.8
   },
   {
    "name": "University of Hyderabad",
@@ -211,7 +211,7 @@
    "url": "https://gbu.edu.in/project-positions/",
    "ok": true,
    "found": 60,
-   "seconds": 2.2
+   "seconds": 2.1
   },
   {
    "name": "Gauhati University",
@@ -225,7 +225,7 @@
    "url": "https://csirhrdg.res.in/",
    "ok": true,
    "found": 0,
-   "seconds": 1.5
+   "seconds": 1.6
   },
   {
    "name": "DBT Research Associateship portal",
@@ -239,7 +239,7 @@
    "url": "https://anrf.gov.in/",
    "ok": true,
    "found": 0,
-   "seconds": 1.0
+   "seconds": 1.6
   },
   {
    "name": "India Science & Technology portal (opportunities)",
@@ -253,21 +253,21 @@
    "url": "https://www.bath.ac.uk/jobs/rss/rss.aspx?cat=359",
    "ok": true,
    "found": 0,
-   "seconds": 0.7
+   "seconds": 0.8
   },
   {
    "name": "EMBL",
    "url": "https://www.embl.org/jobs/",
-   "ok": false,
+   "ok": true,
    "found": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://embl.wd103.myworkdayjobs.com/EMBL"
+   "seconds": 1.7
   },
   {
    "name": "MSCA-funded PhD & postdoc jobs (EU)",
    "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/jobs",
    "ok": true,
    "found": 0,
-   "seconds": 0.7
+   "seconds": 0.8
   },
   {
    "name": "Max Planck Society job board",
