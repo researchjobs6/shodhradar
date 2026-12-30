@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29",
+ "checked": "2026-12-30",
  "sources_ok": 30,
  "sources_total": 39,
  "sources": [
@@ -8,7 +8,7 @@
    "url": "https://www.iisc.ac.in/careers/contract-project-staff/",
    "ok": true,
    "found": 11,
-   "seconds": 1.4
+   "seconds": 1.5
   },
   {
    "name": "IIT Madras (IC&SR)",
@@ -29,7 +29,7 @@
    "url": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "ok": true,
    "found": 60,
-   "seconds": 3.7
+   "seconds": 4.0
   },
   {
    "name": "IIT (BHU) Varanasi",
@@ -43,7 +43,7 @@
    "url": "https://iitg.ac.in/rndproj/recruitment/",
    "ok": true,
    "found": 0,
-   "seconds": 1.5
+   "seconds": 1.4
   },
   {
    "name": "IIT Delhi (IRD)",
@@ -57,7 +57,7 @@
    "url": "https://rnd.iitb.ac.in/jobs",
    "ok": true,
    "found": 6,
-   "seconds": 1.5
+   "seconds": 1.2
   },
   {
    "name": "IIT Roorkee",
@@ -71,14 +71,14 @@
    "url": "https://www.iiserkol.ac.in/web/advertisements",
    "ok": true,
    "found": 4,
-   "seconds": 3.5
+   "seconds": 4.3
   },
   {
    "name": "IISER Pune",
    "url": "https://www.iiserpune.ac.in/opportunities",
    "ok": true,
    "found": 0,
-   "seconds": 2.1
+   "seconds": 1.8
   },
   {
    "name": "IISER Bhopal",
@@ -92,21 +92,21 @@
    "url": "https://iiitk.ac.in/Project-Recruitments/page",
    "ok": true,
    "found": 51,
-   "seconds": 0.4
+   "seconds": 0.3
   },
   {
    "name": "CSIR-NCL Pune",
    "url": "https://jobs.ncl.res.in/",
    "ok": true,
    "found": 0,
-   "seconds": 1.6
+   "seconds": 1.5
   },
   {
    "name": "CSIR-CCMB Hyderabad",
    "url": "https://ccmb.res.in/jobs/",
    "ok": true,
    "found": 7,
-   "seconds": 67.7
+   "seconds": 27.5
   },
   {
    "name": "CSIR-CLRI Chennai",
@@ -134,14 +134,14 @@
    "url": "https://www.icmr.gov.in/employment-opportunities",
    "ok": true,
    "found": 9,
-   "seconds": 1.9
+   "seconds": 2.2
   },
   {
    "name": "ICAR Headquarters",
    "url": "https://icar.org.in/en/vacancies",
    "ok": true,
    "found": 0,
-   "seconds": 2.1
+   "seconds": 1.6
   },
   {
    "name": "DBT (all autonomous institutes)",
@@ -162,14 +162,14 @@
    "url": "https://nipgr.ac.in/",
    "ok": true,
    "found": 0,
-   "seconds": 7.3
+   "seconds": 4.4
   },
   {
    "name": "TIGS Bengaluru",
    "url": "https://tigs.res.in/careers/",
    "ok": true,
    "found": 0,
-   "seconds": 0.3
+   "seconds": 0.4
   },
   {
    "name": "NCBS Bengaluru",
@@ -182,22 +182,22 @@
    "name": "JNU New Delhi (admissions)",
    "url": "https://www.jnu.ac.in/admissions",
    "ok": true,
-   "found": 28,
-   "seconds": 2.1
+   "found": 27,
+   "seconds": 2.4
   },
   {
    "name": "JNU New Delhi (careers)",
    "url": "https://www.jnu.ac.in/career",
    "ok": true,
    "found": 1,
-   "seconds": 2.5
+   "seconds": 3.4
   },
   {
    "name": "Tezpur University",
    "url": "https://www.tezu.ernet.in/",
    "ok": true,
    "found": 0,
-   "seconds": 5.3
+   "seconds": 5.1
   },
   {
    "name": "University of Hyderabad",
@@ -211,7 +211,7 @@
    "url": "https://gbu.edu.in/project-positions/",
    "ok": true,
    "found": 60,
-   "seconds": 2.0
+   "seconds": 2.1
   },
   {
    "name": "Gauhati University",
@@ -253,7 +253,7 @@
    "url": "https://www.bath.ac.uk/jobs/rss/rss.aspx?cat=359",
    "ok": true,
    "found": 0,
-   "seconds": 0.7
+   "seconds": 0.8
   },
   {
    "name": "EMBL",
@@ -267,7 +267,7 @@
    "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/jobs",
    "ok": true,
    "found": 0,
-   "seconds": 0.9
+   "seconds": 2.2
   },
   {
    "name": "Max Planck Society job board",
