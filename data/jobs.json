@@ -1,8 +1,27 @@
 {
- "updated": "2027-01-02T07:08+05:30",
- "count": 463,
- "new_today": 0,
+ "updated": "2027-01-02T16:43+05:30",
+ "count": 464,
+ "new_today": 1,
  "jobs": [
+  {
+   "id": "6af0f3b30e652500",
+   "title": "Project Associate Department of Electrical Engineering Dr. Ketan Rajawat 02 January, 2026 18 January, 2027 Details",
+   "institute": "IIT Kanpur (DoRD)",
+   "org_type": "IIT",
+   "state": "Uttar Pradesh",
+   "city": "Kanpur",
+   "region": "India",
+   "country": "India",
+   "category": "Project Staff",
+   "subject": "Engineering",
+   "is_update": false,
+   "walk_in": false,
+   "last_date": "2027-01-18",
+   "link": "https://www.iitk.ac.in/dord/project/ee-pa-02-01-27.html",
+   "source_page": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02"
+  },
   {
    "id": "be51d682b0a3935c",
    "title": "Advertisement dated December 28, 2026: Advertisement for the position(s) of Project Fellow (PF) in Dept. of HRE (Last date to : February 01, 2027 by 05:00 PM,)",
@@ -7641,7 +7660,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "faf26c3438ff9b3f",
@@ -7661,7 +7680,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "4a57e040ab42b44a",
@@ -7681,7 +7700,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "1851b2bb6bd72954",
@@ -7701,7 +7720,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "3432c47469393374",
@@ -7721,7 +7740,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "c6da05524ee9e423",
@@ -7741,7 +7760,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "5b252128f054a2fd",
@@ -7761,7 +7780,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "8236112fab7e982b",
@@ -7781,7 +7800,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "be96e029a5ca030b",
@@ -7801,7 +7820,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "284c0b3515503dbc",
@@ -7821,7 +7840,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "92781dbd2246ff35",
@@ -7841,7 +7860,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "e9e63e160f618acf",
@@ -7861,7 +7880,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "e3f0a6057cb15ff6",
@@ -7881,7 +7900,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "495f6174bd87573f",
@@ -7901,7 +7920,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "dd66102cbb31cea2",
@@ -7921,7 +7940,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "d6f1b50b6596f001",
@@ -7941,7 +7960,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "c54d188ff10362f0",
@@ -7961,7 +7980,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "0d2d863d0c26f2ff",
@@ -7981,7 +8000,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "066bea508108448e",
@@ -8001,7 +8020,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "e4740b61b2b3ad5b",
@@ -8021,7 +8040,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "9216c7c5e4f9a79c",
@@ -8041,7 +8060,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "fd68319c65c8e973",
@@ -8061,7 +8080,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "815bf3f7bf0dcaea",
@@ -8081,7 +8100,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "67f558627113ffad",
@@ -8101,7 +8120,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "468793c602a8a4a2",
@@ -8121,7 +8140,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "cb3caa42c5400013",
@@ -8141,7 +8160,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "8d26a570a7d01b0d",
@@ -8161,7 +8180,7 @@
    "source_page": "https://www.jnu.ac.in/admissions",
    "first_seen": "2026-12-20",
    "sponsored": false,
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "aabc8805156ebe24",
