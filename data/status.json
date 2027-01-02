@@ -1,6 +1,6 @@
 {
- "checked": "2027-01-01",
- "sources_ok": 30,
+ "checked": "2027-01-02",
+ "sources_ok": 29,
  "sources_total": 39,
  "sources": [
   {
@@ -8,14 +8,14 @@
    "url": "https://www.iisc.ac.in/careers/contract-project-staff/",
    "ok": true,
    "found": 11,
-   "seconds": 1.3
+   "seconds": 1.4
   },
   {
    "name": "IIT Madras (IC&SR)",
    "url": "https://icsrstaff.iitm.ac.in/careers/current_openings.php",
    "ok": true,
    "found": 0,
-   "seconds": 2.2
+   "seconds": 2.3
   },
   {
    "name": "IIT Kharagpur (SRIC)",
@@ -29,14 +29,14 @@
    "url": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
    "ok": true,
    "found": 60,
-   "seconds": 3.7
+   "seconds": 3.5
   },
   {
    "name": "IIT (BHU) Varanasi",
    "url": "https://iitbhu.ac.in/positions",
    "ok": true,
    "found": 60,
-   "seconds": 1.9
+   "seconds": 2.2
   },
   {
    "name": "IIT Guwahati (R&D)",
@@ -50,35 +50,35 @@
    "url": "https://ird.iitd.ac.in/",
    "ok": true,
    "found": 0,
-   "seconds": 0.9
+   "seconds": 1.0
   },
   {
    "name": "IIT Bombay (IRCC)",
    "url": "https://rnd.iitb.ac.in/jobs",
    "ok": true,
    "found": 6,
-   "seconds": 1.4
+   "seconds": 1.1
   },
   {
    "name": "IIT Roorkee",
    "url": "https://www.iitr.ac.in/Careers/Project%20Jobs.html",
    "ok": true,
    "found": 42,
-   "seconds": 1.6
+   "seconds": 1.3
   },
   {
    "name": "IISER Kolkata",
    "url": "https://www.iiserkol.ac.in/web/advertisements",
    "ok": true,
    "found": 4,
-   "seconds": 2.0
+   "seconds": 2.1
   },
   {
    "name": "IISER Pune",
    "url": "https://www.iiserpune.ac.in/opportunities",
    "ok": true,
    "found": 0,
-   "seconds": 1.9
+   "seconds": 1.6
   },
   {
    "name": "IISER Bhopal",
@@ -92,35 +92,35 @@
    "url": "https://iiitk.ac.in/Project-Recruitments/page",
    "ok": true,
    "found": 51,
-   "seconds": 0.2
+   "seconds": 0.3
   },
   {
    "name": "CSIR-NCL Pune",
    "url": "https://jobs.ncl.res.in/",
    "ok": true,
    "found": 0,
-   "seconds": 1.6
+   "seconds": 1.5
   },
   {
    "name": "CSIR-CCMB Hyderabad",
    "url": "https://ccmb.res.in/jobs/",
    "ok": true,
    "found": 7,
-   "seconds": 51.8
+   "seconds": 32.9
   },
   {
    "name": "CSIR-CLRI Chennai",
    "url": "https://clri.org/careers.aspx",
    "ok": true,
    "found": 60,
-   "seconds": 2.6
+   "seconds": 2.3
   },
   {
    "name": "CSIR-NEIST Jorhat",
    "url": "https://www.neist.res.in/",
    "ok": true,
    "found": 1,
-   "seconds": 1.6
+   "seconds": 2.7
   },
   {
    "name": "CSIR-NPL New Delhi",
@@ -141,7 +141,7 @@
    "url": "https://icar.org.in/en/vacancies",
    "ok": true,
    "found": 0,
-   "seconds": 2.4
+   "seconds": 2.0
   },
   {
    "name": "DBT (all autonomous institutes)",
@@ -155,41 +155,41 @@
    "url": "https://www.nii.res.in/en/announcements",
    "ok": true,
    "found": 1,
-   "seconds": 1.0
+   "seconds": 1.1
   },
   {
    "name": "BRIC-NIPGR New Delhi",
    "url": "https://nipgr.ac.in/",
    "ok": true,
    "found": 0,
-   "seconds": 6.2
+   "seconds": 6.1
   },
   {
    "name": "TIGS Bengaluru",
    "url": "https://tigs.res.in/careers/",
    "ok": true,
    "found": 0,
-   "seconds": 0.5
+   "seconds": 0.4
   },
   {
    "name": "NCBS Bengaluru",
    "url": "https://www.ncbs.res.in/jobportal",
    "ok": true,
    "found": 0,
-   "seconds": 0.8
+   "seconds": 1.1
   },
   {
    "name": "JNU New Delhi (admissions)",
    "url": "https://www.jnu.ac.in/admissions",
    "ok": true,
    "found": 27,
-   "seconds": 2.7
+   "seconds": 2.2
   },
   {
    "name": "JNU New Delhi (careers)",
    "url": "https://www.jnu.ac.in/career",
    "ok": true,
-   "found": 1,
+   "found": 0,
    "seconds": 2.5
   },
   {
@@ -197,7 +197,7 @@
    "url": "https://www.tezu.ernet.in/",
    "ok": true,
    "found": 0,
-   "seconds": 5.3
+   "seconds": 3.7
   },
   {
    "name": "University of Hyderabad",
@@ -209,16 +209,16 @@
   {
    "name": "Gautam Buddha University",
    "url": "https://gbu.edu.in/project-positions/",
-   "ok": true,
-   "found": 60,
-   "seconds": 2.3
+   "ok": false,
+   "found": 0,
+   "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
   },
   {
    "name": "Gauhati University",
    "url": "https://gauhati.ac.in/",
    "ok": true,
    "found": 0,
-   "seconds": 0.1
+   "seconds": 0.4
   },
   {
    "name": "CSIR-HRDG (fellowships & RA)",
@@ -239,7 +239,7 @@
    "url": "https://anrf.gov.in/",
    "ok": true,
    "found": 0,
-   "seconds": 1.1
+   "seconds": 1.2
   },
   {
    "name": "India Science & Technology portal (opportunities)",
@@ -267,7 +267,7 @@
    "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/jobs",
    "ok": true,
    "found": 0,
-   "seconds": 0.5
+   "seconds": 0.8
   },
   {
    "name": "Max Planck Society job board",
